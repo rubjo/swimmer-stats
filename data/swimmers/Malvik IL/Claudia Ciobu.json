@@ -4,7 +4,7 @@
   "club": "Malvik IL",
   "birthYear": 2015,
   "gender": "female",
-  "timestamp": "2026-11-24T23:28:25.455Z",
+  "timestamp": "2026-11-29T22:33:36.557Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -25,9 +25,19 @@
           "Sted": "Hommelvik",
           "Basseng": "25m",
           "D": "",
+          "RK": "69",
+          "RA": "1384",
+          "pid": "4272720"
+        },
+        {
+          "Tid": "37,51",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
           "RK": "",
           "RA": "",
-          "pid": "4272720"
+          "pid": "4284433"
         }
       ]
     },
@@ -50,9 +60,49 @@
           "Sted": "Hommelvik",
           "Basseng": "25m",
           "D": "",
-          "RK": "82",
-          "RA": "1269",
+          "RK": "",
+          "RA": "",
           "pid": "4272641"
+        },
+        {
+          "Tid": "47,50",
+          "Dato": "28.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "36",
+          "RA": "1029",
+          "pid": "4284324"
+        },
+        {
+          "Tid": "47,80",
+          "Dato": "28.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4284679",
+          "partOf": "100m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "1.42,67",
+          "Dato": "28.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "29",
+          "RA": "818",
+          "pid": "4284678",
+          "splits": [
+            "47,80",
+            "54,87"
+          ]
         }
       ]
     }

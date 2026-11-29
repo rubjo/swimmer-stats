@@ -4,7 +4,7 @@
   "club": "Verdal SK",
   "birthYear": 2010,
   "gender": "female",
-  "timestamp": "2026-11-28T19:56:33.772Z",
+  "timestamp": "2026-11-29T20:36:34.543Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -1023,9 +1023,20 @@
           "Sted": "Hommelvik",
           "Basseng": "25m",
           "D": "",
+          "RK": "97",
+          "RA": "550",
+          "pid": "4272723"
+        },
+        {
+          "Tid": "32,08",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "D",
           "RK": "",
           "RA": "",
-          "pid": "4272723"
+          "pid": "4284801",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -1533,6 +1544,16 @@
           "RA": "",
           "pid": "4273359",
           "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "35,23",
+          "Dato": "28.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "99",
+          "RA": "506",
+          "pid": "4284135"
         }
       ]
     },
@@ -2565,8 +2586,8 @@
           "Sted": "Hommelvik",
           "Basseng": "25m",
           "D": "",
-          "RK": "57",
-          "RA": "328",
+          "RK": "",
+          "RA": "",
           "pid": "4272643"
         },
         {
@@ -2590,6 +2611,16 @@
           "RA": "",
           "pid": "4246898",
           "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "39,18",
+          "Dato": "28.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "52",
+          "RA": "299",
+          "pid": "4284290"
         }
       ]
     },
@@ -3398,6 +3429,20 @@
           "RA": "",
           "pid": "2818623",
           "splits": []
+        },
+        {
+          "Tid": "1.09,41",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "90",
+          "RA": "466",
+          "pid": "4284800",
+          "splits": [
+            "32,08",
+            "37,33"
+          ]
         }
       ]
     },

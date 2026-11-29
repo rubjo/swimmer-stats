@@ -4,7 +4,7 @@
   "club": "Malvik IL",
   "birthYear": 2010,
   "gender": "female",
-  "timestamp": "2026-11-25T00:17:11.970Z",
+  "timestamp": "2026-11-29T21:22:05.594Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -201,9 +201,20 @@
           "Sted": "Kristiansund",
           "Basseng": "25m",
           "D": "F",
+          "RK": "156",
+          "RA": "1056",
+          "pid": "4250910"
+        },
+        {
+          "Tid": "38,82",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "D",
           "RK": "",
           "RA": "",
-          "pid": "4250910"
+          "pid": "4284857",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -526,6 +537,17 @@
           "RA": "",
           "pid": "4273679",
           "partOf": "400m Individuell medley"
+        },
+        {
+          "Tid": "43,60",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4285239",
+          "partOf": "200m Individuell medley"
         }
       ]
     },
@@ -865,6 +887,20 @@
             "45,34"
           ],
           "partOf": "400m Fri"
+        },
+        {
+          "Tid": "1.18,53",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4284856",
+          "splits": [
+            "38,82",
+            "39,71"
+          ]
         }
       ]
     },
@@ -1360,7 +1396,7 @@
           "Basseng": "25m",
           "D": "",
           "RK": "116",
-          "RA": "612",
+          "RA": "614",
           "pid": "4215189",
           "splits": [
             "46,08",
@@ -1506,6 +1542,17 @@
             "53,99",
             "43,62"
           ]
+        },
+        {
+          "Tid": "3.07,62",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4285238",
+          "splits": []
         }
       ]
     },
@@ -1791,8 +1838,8 @@
           "Sted": "Hommelvik",
           "Basseng": "25m",
           "D": "F",
-          "RK": "",
-          "RA": "",
+          "RK": "118",
+          "RA": "794",
           "pid": "4273734"
         }
       ]
@@ -1806,12 +1853,26 @@
           "Sted": "Hommelvik",
           "Basseng": "25m",
           "D": "",
-          "RK": "",
-          "RA": "",
+          "RK": "76",
+          "RA": "445",
           "pid": "4272860",
           "splits": [
             "42,02",
             "43,58"
+          ]
+        },
+        {
+          "Tid": "1.29,42",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4284562",
+          "splits": [
+            "43,92",
+            "45,50"
           ]
         }
       ]

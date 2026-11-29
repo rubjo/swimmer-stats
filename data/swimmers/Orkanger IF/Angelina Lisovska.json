@@ -4,7 +4,7 @@
   "club": "Orkanger IF",
   "birthYear": 2014,
   "gender": "female",
-  "timestamp": "2026-11-23T13:21:57.710Z",
+  "timestamp": "2026-11-29T21:44:36.617Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -28,6 +28,27 @@
           "RK": "294",
           "RA": "2011",
           "pid": "4108319"
+        },
+        {
+          "Tid": "44,86",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "283",
+          "RA": "1959",
+          "pid": "4284430"
+        },
+        {
+          "Tid": "46,75",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4284845",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -43,6 +64,80 @@
           "RK": "",
           "RA": "",
           "pid": "3813548"
+        },
+        {
+          "Tid": "54,30",
+          "Dato": "28.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "225",
+          "RA": "1531",
+          "pid": "4284320"
+        },
+        {
+          "Tid": "57,40",
+          "Dato": "28.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4284668",
+          "partOf": "100m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Butterfly",
+      "races": [
+        {
+          "Tid": "54,18",
+          "Dato": "28.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "215",
+          "RA": "1519",
+          "pid": "4284172"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "1.45,74",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "261",
+          "RA": "1754",
+          "pid": "4284844",
+          "splits": [
+            "46,75",
+            "58,99"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "2.06,92",
+          "Dato": "28.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "247",
+          "RA": "1478",
+          "pid": "4284667",
+          "splits": [
+            "57,40",
+            "1.09,52"
+          ]
         }
       ]
     }

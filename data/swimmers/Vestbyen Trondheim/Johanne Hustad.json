@@ -4,7 +4,7 @@
   "club": "Vestbyen Trondheim",
   "birthYear": 2012,
   "gender": "female",
-  "timestamp": "2026-11-24T23:14:17.550Z",
+  "timestamp": "2026-11-29T21:22:32.756Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -337,9 +337,30 @@
           "Sted": "Namsos",
           "Basseng": "25m",
           "D": "F",
+          "RK": "110",
+          "RA": "665",
+          "pid": "4283279"
+        },
+        {
+          "Tid": "32,19",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
           "RK": "",
           "RA": "",
-          "pid": "4283279"
+          "pid": "4284385"
+        },
+        {
+          "Tid": "33,84",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4284787",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -605,8 +626,8 @@
           "Sted": "Namsos",
           "Basseng": "25m",
           "D": "",
-          "RK": "",
-          "RA": "",
+          "RK": "65",
+          "RA": "371",
           "pid": "4282179"
         }
       ]
@@ -1207,6 +1228,20 @@
             "39,74"
           ],
           "partOf": "200m Fri"
+        },
+        {
+          "Tid": "1.11,29",
+          "Dato": "29.11.2026",
+          "Sted": "Stjørdal",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "106",
+          "RA": "569",
+          "pid": "4284786",
+          "splits": [
+            "33,84",
+            "37,45"
+          ]
         }
       ]
     },
@@ -1462,8 +1497,8 @@
           "Sted": "Namsos",
           "Basseng": "25m",
           "D": "",
-          "RK": "",
-          "RA": "",
+          "RK": "51",
+          "RA": "250",
           "pid": "4282402",
           "splits": [
             "38,0",
