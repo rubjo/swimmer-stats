@@ -4,61 +4,11 @@
   "club": "Skien SK",
   "birthYear": 2012,
   "gender": "male",
-  "timestamp": "2026-11-29T21:18:35.796Z",
+  "timestamp": "2026-11-30T13:42:53.727Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
       "races": [
-        {
-          "Tid": "26,69",
-          "Dato": "14.03.2026",
-          "Sted": "Porsgrunn",
-          "Basseng": "25m",
-          "D": "F",
-          "RK": "17",
-          "RA": "408",
-          "pid": "3895942"
-        },
-        {
-          "Tid": "26,70",
-          "Dato": "14.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3969683"
-        },
-        {
-          "Tid": "26,97",
-          "Dato": "07.02.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "F",
-          "RK": "",
-          "RA": "",
-          "pid": "3873734"
-        },
-        {
-          "Tid": "26,98",
-          "Dato": "01.05.2026",
-          "Sted": "Drammen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3942664"
-        },
-        {
-          "Tid": "27,11",
-          "Dato": "19.04.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3928930"
-        },
         {
           "Tid": "27,19",
           "Dato": "24.10.2025",
@@ -68,16 +18,6 @@
           "RK": "5",
           "RA": "503",
           "pid": "3796350"
-        },
-        {
-          "Tid": "27,24",
-          "Dato": "14.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3969684"
         },
         {
           "Tid": "27,60",
@@ -110,16 +50,6 @@
           "pid": "3742302"
         },
         {
-          "Tid": "28,56",
-          "Dato": "02.05.2026",
-          "Sted": "Drammen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3945348"
-        },
-        {
           "Tid": "29,18",
           "Dato": "20.09.2025",
           "Sted": "Horten",
@@ -131,17 +61,6 @@
           "partOf": "100m Fri"
         },
         {
-          "Tid": "29,25",
-          "Dato": "03.05.2026",
-          "Sted": "Drammen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3943588",
-          "partOf": "100m Fri"
-        },
-        {
           "Tid": "29,68",
           "Dato": "13.06.2025",
           "Sted": "Hamar",
@@ -150,61 +69,6 @@
           "RK": "6",
           "RA": "539",
           "pid": "3718532"
-        },
-        {
-          "Tid": "29,90",
-          "Dato": "03.05.2026",
-          "Sted": "Drammen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3944155",
-          "partOf": "200m Fri"
-        },
-        {
-          "Tid": "30,00",
-          "Dato": "10.04.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3923985",
-          "partOf": "400m Fri"
-        },
-        {
-          "Tid": "30,41",
-          "Dato": "29.05.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3955015",
-          "partOf": "400m Fri"
-        },
-        {
-          "Tid": "31,34",
-          "Dato": "14.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3972701",
-          "partOf": "200m Fri"
-        },
-        {
-          "Tid": "31,41",
-          "Dato": "07.02.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3873606",
-          "partOf": "400m Fri"
         },
         {
           "Tid": "31,54",
@@ -556,92 +420,148 @@
           "RA": "",
           "pid": "4270275",
           "partOf": "200m Fri"
+        },
+        {
+          "Tid": "26,69",
+          "Dato": "14.03.2026",
+          "Sted": "Porsgrunn",
+          "Basseng": "25m",
+          "D": "F",
+          "RK": "17",
+          "RA": "416",
+          "pid": "4116491"
+        },
+        {
+          "Tid": "26,70",
+          "Dato": "14.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4189796"
+        },
+        {
+          "Tid": "26,97",
+          "Dato": "07.02.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "F",
+          "RK": "",
+          "RA": "",
+          "pid": "4094998"
+        },
+        {
+          "Tid": "26,98",
+          "Dato": "01.05.2026",
+          "Sted": "Drammen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4162895"
+        },
+        {
+          "Tid": "27,11",
+          "Dato": "19.04.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4149197"
+        },
+        {
+          "Tid": "27,24",
+          "Dato": "14.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4189797"
+        },
+        {
+          "Tid": "28,56",
+          "Dato": "02.05.2026",
+          "Sted": "Drammen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4165600"
+        },
+        {
+          "Tid": "29,25",
+          "Dato": "03.05.2026",
+          "Sted": "Drammen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4163834",
+          "partOf": "100m Fri"
+        },
+        {
+          "Tid": "29,90",
+          "Dato": "03.05.2026",
+          "Sted": "Drammen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4164407",
+          "partOf": "200m Fri"
+        },
+        {
+          "Tid": "30,00",
+          "Dato": "10.04.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4144328",
+          "partOf": "400m Fri"
+        },
+        {
+          "Tid": "30,41",
+          "Dato": "29.05.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4175160",
+          "partOf": "400m Fri"
+        },
+        {
+          "Tid": "31,34",
+          "Dato": "14.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4192818",
+          "partOf": "200m Fri"
+        },
+        {
+          "Tid": "31,41",
+          "Dato": "07.02.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4094866",
+          "partOf": "400m Fri"
         }
       ]
     },
     {
       "distanse": "50m Butterfly",
       "races": [
-        {
-          "Tid": "28,26",
-          "Dato": "18.04.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "4",
-          "RA": "187",
-          "pid": "3928157"
-        },
-        {
-          "Tid": "28,40",
-          "Dato": "14.03.2026",
-          "Sted": "Porsgrunn",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "9",
-          "RA": "278",
-          "pid": "3894236"
-        },
-        {
-          "Tid": "28,80",
-          "Dato": "13.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3968864"
-        },
-        {
-          "Tid": "29,13",
-          "Dato": "13.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3968863"
-        },
-        {
-          "Tid": "29,25",
-          "Dato": "24.01.2026",
-          "Sted": "Kristiansand",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3848842"
-        },
-        {
-          "Tid": "29,25",
-          "Dato": "02.05.2026",
-          "Sted": "Drammen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3941823"
-        },
-        {
-          "Tid": "29,75",
-          "Dato": "24.01.2026",
-          "Sted": "Kristiansand",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3848841"
-        },
-        {
-          "Tid": "29,88",
-          "Dato": "07.02.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3872751"
-        },
         {
           "Tid": "30,46",
           "Dato": "25.10.2025",
@@ -653,50 +573,6 @@
           "pid": "3795707"
         },
         {
-          "Tid": "30,78",
-          "Dato": "11.04.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3921906",
-          "partOf": "100m Butterfly"
-        },
-        {
-          "Tid": "30,86",
-          "Dato": "19.04.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3929278",
-          "partOf": "100m Butterfly"
-        },
-        {
-          "Tid": "30,97",
-          "Dato": "30.05.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3952938",
-          "partOf": "100m Butterfly"
-        },
-        {
-          "Tid": "31,00",
-          "Dato": "12.04.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3923403",
-          "partOf": "200m Individuell medley"
-        },
-        {
           "Tid": "31,23",
           "Dato": "11.10.2025",
           "Sted": "Sarpsborg",
@@ -706,28 +582,6 @@
           "RA": "",
           "pid": "3781990",
           "partOf": "100m Butterfly"
-        },
-        {
-          "Tid": "31,53",
-          "Dato": "31.05.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3954402",
-          "partOf": "200m Individuell medley"
-        },
-        {
-          "Tid": "32,03",
-          "Dato": "07.02.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3873523",
-          "partOf": "200m Individuell medley"
         },
         {
           "Tid": "32,45",
@@ -823,17 +677,6 @@
           "pid": "3560782"
         },
         {
-          "Tid": "33,55",
-          "Dato": "13.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3973306",
-          "partOf": "200m Individuell medley"
-        },
-        {
           "Tid": "33,66",
           "Dato": "08.06.2025",
           "Sted": "Porsgrunn",
@@ -853,17 +696,6 @@
           "RK": "",
           "RA": "",
           "pid": "3783743",
-          "partOf": "400m Individuell medley"
-        },
-        {
-          "Tid": "34,05",
-          "Dato": "14.03.2026",
-          "Sted": "Porsgrunn",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3895812",
           "partOf": "400m Individuell medley"
         },
         {
@@ -1207,6 +1039,174 @@
           "RA": "",
           "pid": "4241693",
           "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "28,26",
+          "Dato": "18.04.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "4",
+          "RA": "187",
+          "pid": "4148420"
+        },
+        {
+          "Tid": "28,40",
+          "Dato": "14.03.2026",
+          "Sted": "Porsgrunn",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "9",
+          "RA": "289",
+          "pid": "4114766"
+        },
+        {
+          "Tid": "28,80",
+          "Dato": "13.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4188973"
+        },
+        {
+          "Tid": "29,13",
+          "Dato": "13.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4188972"
+        },
+        {
+          "Tid": "29,25",
+          "Dato": "24.01.2026",
+          "Sted": "Kristiansand",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4069541"
+        },
+        {
+          "Tid": "29,25",
+          "Dato": "02.05.2026",
+          "Sted": "Drammen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4162047"
+        },
+        {
+          "Tid": "29,75",
+          "Dato": "24.01.2026",
+          "Sted": "Kristiansand",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4069540"
+        },
+        {
+          "Tid": "29,88",
+          "Dato": "07.02.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4093989"
+        },
+        {
+          "Tid": "30,78",
+          "Dato": "11.04.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4142249",
+          "partOf": "100m Butterfly"
+        },
+        {
+          "Tid": "30,86",
+          "Dato": "19.04.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4149545",
+          "partOf": "100m Butterfly"
+        },
+        {
+          "Tid": "30,97",
+          "Dato": "30.05.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4173083",
+          "partOf": "100m Butterfly"
+        },
+        {
+          "Tid": "31,00",
+          "Dato": "12.04.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4143746",
+          "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "31,53",
+          "Dato": "31.05.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4174547",
+          "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "32,03",
+          "Dato": "07.02.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4094781",
+          "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "33,55",
+          "Dato": "13.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4193423",
+          "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "34,05",
+          "Dato": "14.03.2026",
+          "Sted": "Porsgrunn",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4116361",
+          "partOf": "400m Individuell medley"
         }
       ]
     },
@@ -1339,26 +1339,6 @@
       "distanse": "50m Bryst",
       "races": [
         {
-          "Tid": "32,90",
-          "Dato": "14.03.2026",
-          "Sted": "Porsgrunn",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3894367"
-        },
-        {
-          "Tid": "34,30",
-          "Dato": "24.01.2026",
-          "Sted": "Kristiansand",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3849500"
-        },
-        {
           "Tid": "34,48",
           "Dato": "26.10.2025",
           "Sted": "Stavanger",
@@ -1369,27 +1349,6 @@
           "pid": "3796124"
         },
         {
-          "Tid": "34,76",
-          "Dato": "15.03.2026",
-          "Sted": "Porsgrunn",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3894714",
-          "partOf": "100m Bryst"
-        },
-        {
-          "Tid": "34,80",
-          "Dato": "24.01.2026",
-          "Sted": "Kristiansand",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3849501"
-        },
-        {
           "Tid": "34,89",
           "Dato": "20.09.2025",
           "Sted": "Horten",
@@ -1398,27 +1357,6 @@
           "RK": "",
           "RA": "",
           "pid": "3753668"
-        },
-        {
-          "Tid": "35,02",
-          "Dato": "02.05.2026",
-          "Sted": "Drammen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3942351"
-        },
-        {
-          "Tid": "35,59",
-          "Dato": "17.04.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3929729",
-          "partOf": "100m Bryst"
         },
         {
           "Tid": "35,91",
@@ -1443,17 +1381,6 @@
           "partOf": "100m Bryst"
         },
         {
-          "Tid": "36,74",
-          "Dato": "11.04.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3922769",
-          "partOf": "200m Bryst"
-        },
-        {
           "Tid": "36,81",
           "Dato": "12.10.2025",
           "Sted": "Sarpsborg",
@@ -1463,17 +1390,6 @@
           "RA": "",
           "pid": "3782218",
           "partOf": "100m Bryst"
-        },
-        {
-          "Tid": "37,00",
-          "Dato": "30.05.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3953746",
-          "partOf": "200m Bryst"
         },
         {
           "Tid": "37,04",
@@ -1497,17 +1413,6 @@
           "partOf": "100m Bryst"
         },
         {
-          "Tid": "37,60",
-          "Dato": "18.04.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3931120",
-          "partOf": "200m Bryst"
-        },
-        {
           "Tid": "37,85",
           "Dato": "12.10.2025",
           "Sted": "Sarpsborg",
@@ -1517,17 +1422,6 @@
           "RA": "",
           "pid": "3782725",
           "partOf": "200m Bryst"
-        },
-        {
-          "Tid": "38,40",
-          "Dato": "14.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3970614",
-          "partOf": "100m Bryst"
         },
         {
           "Tid": "38,57",
@@ -1559,17 +1453,6 @@
           "RK": "",
           "RA": "",
           "pid": "3719721",
-          "partOf": "100m Bryst"
-        },
-        {
-          "Tid": "38,74",
-          "Dato": "14.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3970612",
           "partOf": "100m Bryst"
         },
         {
@@ -1923,37 +1806,129 @@
           "RA": "",
           "pid": "4257191",
           "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "32,90",
+          "Dato": "14.03.2026",
+          "Sted": "Porsgrunn",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4114900"
+        },
+        {
+          "Tid": "34,30",
+          "Dato": "24.01.2026",
+          "Sted": "Kristiansand",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4070363"
+        },
+        {
+          "Tid": "34,76",
+          "Dato": "15.03.2026",
+          "Sted": "Porsgrunn",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4115251",
+          "partOf": "100m Bryst"
+        },
+        {
+          "Tid": "34,80",
+          "Dato": "24.01.2026",
+          "Sted": "Kristiansand",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4070364"
+        },
+        {
+          "Tid": "35,02",
+          "Dato": "02.05.2026",
+          "Sted": "Drammen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4162578"
+        },
+        {
+          "Tid": "35,59",
+          "Dato": "17.04.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4149998",
+          "partOf": "100m Bryst"
+        },
+        {
+          "Tid": "36,74",
+          "Dato": "11.04.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4143112",
+          "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "37,00",
+          "Dato": "30.05.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4173891",
+          "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "37,60",
+          "Dato": "18.04.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4151393",
+          "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "38,40",
+          "Dato": "14.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4190730",
+          "partOf": "100m Bryst"
+        },
+        {
+          "Tid": "38,74",
+          "Dato": "14.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4190728",
+          "partOf": "100m Bryst"
         }
       ]
     },
     {
       "distanse": "100m Fri",
       "races": [
-        {
-          "Tid": "59,95",
-          "Dato": "02.05.2026",
-          "Sted": "Drammen",
-          "Basseng": "50m",
-          "D": "F",
-          "RK": "",
-          "RA": "",
-          "pid": "3945349",
-          "splits": []
-        },
-        {
-          "Tid": "1.00,15",
-          "Dato": "03.05.2026",
-          "Sted": "Drammen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3943587",
-          "splits": [
-            "29,25",
-            "30,90"
-          ]
-        },
         {
           "Tid": "1.01,48",
           "Dato": "20.09.2025",
@@ -1967,51 +1942,6 @@
             "29,18",
             "32,30"
           ]
-        },
-        {
-          "Tid": "1.04,01",
-          "Dato": "03.05.2026",
-          "Sted": "Drammen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3944156",
-          "splits": [
-            "29,90",
-            "34,11"
-          ],
-          "partOf": "200m Fri"
-        },
-        {
-          "Tid": "1.04,18",
-          "Dato": "10.04.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3923986",
-          "splits": [
-            "30,0",
-            "34,18"
-          ],
-          "partOf": "400m Fri"
-        },
-        {
-          "Tid": "1.04,82",
-          "Dato": "29.05.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3955016",
-          "splits": [
-            "30,41",
-            "34,41"
-          ],
-          "partOf": "400m Fri"
         },
         {
           "Tid": "1.05,46",
@@ -2028,21 +1958,6 @@
           ]
         },
         {
-          "Tid": "1.06,55",
-          "Dato": "14.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3972702",
-          "splits": [
-            "31,34",
-            "35,21"
-          ],
-          "partOf": "200m Fri"
-        },
-        {
           "Tid": "1.06,70",
           "Dato": "14.06.2025",
           "Sted": "Hamar",
@@ -2055,21 +1970,6 @@
             "32,06",
             "34,64"
           ]
-        },
-        {
-          "Tid": "1.06,96",
-          "Dato": "07.02.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3873607",
-          "splits": [
-            "31,41",
-            "35,55"
-          ],
-          "partOf": "400m Fri"
         },
         {
           "Tid": "1.08,48",
@@ -2362,54 +2262,112 @@
             "33,86"
           ],
           "partOf": "200m Fri"
+        },
+        {
+          "Tid": "59,95",
+          "Dato": "02.05.2026",
+          "Sted": "Drammen",
+          "Basseng": "50m",
+          "D": "F",
+          "RK": "",
+          "RA": "",
+          "pid": "4165601",
+          "splits": []
+        },
+        {
+          "Tid": "1.00,15",
+          "Dato": "03.05.2026",
+          "Sted": "Drammen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4163833",
+          "splits": [
+            "29,25",
+            "30,90"
+          ]
+        },
+        {
+          "Tid": "1.04,01",
+          "Dato": "03.05.2026",
+          "Sted": "Drammen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4164408",
+          "splits": [
+            "29,90",
+            "34,11"
+          ],
+          "partOf": "200m Fri"
+        },
+        {
+          "Tid": "1.04,18",
+          "Dato": "10.04.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4144329",
+          "splits": [
+            "30,0",
+            "34,18"
+          ],
+          "partOf": "400m Fri"
+        },
+        {
+          "Tid": "1.04,82",
+          "Dato": "29.05.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4175161",
+          "splits": [
+            "30,41",
+            "34,41"
+          ],
+          "partOf": "400m Fri"
+        },
+        {
+          "Tid": "1.06,55",
+          "Dato": "14.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4192819",
+          "splits": [
+            "31,34",
+            "35,21"
+          ],
+          "partOf": "200m Fri"
+        },
+        {
+          "Tid": "1.06,96",
+          "Dato": "07.02.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4094867",
+          "splits": [
+            "31,41",
+            "35,55"
+          ],
+          "partOf": "400m Fri"
         }
       ]
     },
     {
       "distanse": "100m Butterfly",
       "races": [
-        {
-          "Tid": "1.03,99",
-          "Dato": "30.05.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "8",
-          "RA": "167",
-          "pid": "3952937",
-          "splits": [
-            "30,97",
-            "33,02"
-          ]
-        },
-        {
-          "Tid": "1.04,81",
-          "Dato": "11.04.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3921905",
-          "splits": [
-            "30,78",
-            "34,03"
-          ]
-        },
-        {
-          "Tid": "1.06,17",
-          "Dato": "19.04.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "4",
-          "RA": "149",
-          "pid": "3929277",
-          "splits": [
-            "30,86",
-            "35,31"
-          ]
-        },
         {
           "Tid": "1.08,84",
           "Dato": "11.10.2025",
@@ -2437,21 +2395,6 @@
             "33,66",
             "38,52"
           ]
-        },
-        {
-          "Tid": "1.12,47",
-          "Dato": "14.03.2026",
-          "Sted": "Porsgrunn",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3895813",
-          "splits": [
-            "34,05",
-            "38,42"
-          ],
-          "partOf": "400m Individuell medley"
         },
         {
           "Tid": "1.13,06",
@@ -2621,40 +2564,69 @@
             "30,52",
             "35,74"
           ]
+        },
+        {
+          "Tid": "1.03,99",
+          "Dato": "30.05.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "8",
+          "RA": "180",
+          "pid": "4173082",
+          "splits": [
+            "30,97",
+            "33,02"
+          ]
+        },
+        {
+          "Tid": "1.04,81",
+          "Dato": "11.04.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4142248",
+          "splits": [
+            "30,78",
+            "34,03"
+          ]
+        },
+        {
+          "Tid": "1.06,17",
+          "Dato": "19.04.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "4",
+          "RA": "149",
+          "pid": "4149544",
+          "splits": [
+            "30,86",
+            "35,31"
+          ]
+        },
+        {
+          "Tid": "1.12,47",
+          "Dato": "14.03.2026",
+          "Sted": "Porsgrunn",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4116362",
+          "splits": [
+            "34,05",
+            "38,42"
+          ],
+          "partOf": "400m Individuell medley"
         }
       ]
     },
     {
       "distanse": "100m Rygg",
       "races": [
-        {
-          "Tid": "1.07,67",
-          "Dato": "13.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3970277",
-          "splits": [
-            "33,12",
-            "34,55"
-          ]
-        },
-        {
-          "Tid": "1.09,57",
-          "Dato": "13.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3970278",
-          "splits": [
-            "33,91",
-            "35,66"
-          ]
-        },
         {
           "Tid": "1.10,91",
           "Dato": "07.09.2025",
@@ -2864,6 +2836,34 @@
             "31,42",
             "33,86"
           ]
+        },
+        {
+          "Tid": "1.07,67",
+          "Dato": "13.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "2",
+          "RA": "101",
+          "pid": "4190391",
+          "splits": [
+            "33,12",
+            "34,55"
+          ]
+        },
+        {
+          "Tid": "1.09,57",
+          "Dato": "13.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4190392",
+          "splits": [
+            "33,91",
+            "35,66"
+          ]
         }
       ]
     },
@@ -3016,20 +3016,6 @@
       "distanse": "100m Bryst",
       "races": [
         {
-          "Tid": "1.14,10",
-          "Dato": "15.03.2026",
-          "Sted": "Porsgrunn",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3894713",
-          "splits": [
-            "34,76",
-            "39,34"
-          ]
-        },
-        {
           "Tid": "1.15,18",
           "Dato": "22.11.2025",
           "Sted": "Sandefjord",
@@ -3058,35 +3044,6 @@
           ]
         },
         {
-          "Tid": "1.17,09",
-          "Dato": "17.04.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3929728",
-          "splits": [
-            "35,59",
-            "41,50"
-          ]
-        },
-        {
-          "Tid": "1.18,78",
-          "Dato": "11.04.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3922770",
-          "splits": [
-            "36,74",
-            "42,04"
-          ],
-          "partOf": "200m Bryst"
-        },
-        {
           "Tid": "1.18,80",
           "Dato": "12.10.2025",
           "Sted": "Sarpsborg",
@@ -3099,21 +3056,6 @@
             "36,81",
             "41,99"
           ]
-        },
-        {
-          "Tid": "1.18,86",
-          "Dato": "30.05.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3953747",
-          "splits": [
-            "37,0",
-            "41,86"
-          ],
-          "partOf": "200m Bryst"
         },
         {
           "Tid": "1.19,91",
@@ -3130,34 +3072,6 @@
           ]
         },
         {
-          "Tid": "1.20,84",
-          "Dato": "14.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3970613",
-          "splits": [
-            "38,40",
-            "42,44"
-          ]
-        },
-        {
-          "Tid": "1.21,06",
-          "Dato": "14.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3970611",
-          "splits": [
-            "38,74",
-            "42,32"
-          ]
-        },
-        {
           "Tid": "1.21,21",
           "Dato": "12.10.2025",
           "Sted": "Sarpsborg",
@@ -3169,21 +3083,6 @@
           "splits": [
             "37,85",
             "43,36"
-          ],
-          "partOf": "200m Bryst"
-        },
-        {
-          "Tid": "1.21,65",
-          "Dato": "18.04.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3931121",
-          "splits": [
-            "37,60",
-            "44,05"
           ],
           "partOf": "200m Bryst"
         },
@@ -3532,95 +3431,113 @@
             "40,65"
           ],
           "partOf": "200m Bryst"
-        }
-      ]
-    },
-    {
-      "distanse": "200m Fri",
-      "races": [
+        },
         {
-          "Tid": "2.11,81",
-          "Dato": "03.05.2026",
-          "Sted": "Drammen",
-          "Basseng": "50m",
+          "Tid": "1.14,10",
+          "Dato": "15.03.2026",
+          "Sted": "Porsgrunn",
+          "Basseng": "25m",
           "D": "",
           "RK": "",
           "RA": "",
-          "pid": "3944154",
+          "pid": "4115250",
           "splits": [
-            "29,90",
-            "34,11",
-            "34,19",
-            "33,61"
+            "34,76",
+            "39,34"
           ]
         },
         {
-          "Tid": "2.14,09",
-          "Dato": "10.04.2026",
+          "Tid": "1.17,09",
+          "Dato": "17.04.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "6",
+          "RA": "139",
+          "pid": "4149997",
+          "splits": [
+            "35,59",
+            "41,50"
+          ]
+        },
+        {
+          "Tid": "1.18,78",
+          "Dato": "11.04.2026",
           "Sted": "Horten",
           "Basseng": "25m",
           "D": "D",
           "RK": "",
           "RA": "",
-          "pid": "3923987",
+          "pid": "4143113",
           "splits": [
-            "30,0",
-            "34,18",
-            "34,50",
-            "35,41"
+            "36,74",
+            "42,04"
           ],
-          "partOf": "400m Fri"
+          "partOf": "200m Bryst"
         },
         {
-          "Tid": "2.14,25",
+          "Tid": "1.18,86",
+          "Dato": "30.05.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4173892",
+          "splits": [
+            "37,0",
+            "41,86"
+          ],
+          "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "1.20,84",
           "Dato": "14.06.2026",
           "Sted": "Bergen",
           "Basseng": "50m",
           "D": "",
           "RK": "",
           "RA": "",
-          "pid": "3972700",
+          "pid": "4190729",
           "splits": [
-            "31,34",
-            "35,21",
-            "34,42",
-            "33,28"
+            "38,40",
+            "42,44"
           ]
         },
         {
-          "Tid": "2.15,02",
-          "Dato": "29.05.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "25m",
-          "D": "D",
+          "Tid": "1.21,06",
+          "Dato": "14.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
           "RK": "",
           "RA": "",
-          "pid": "3955017",
+          "pid": "4190727",
           "splits": [
-            "30,41",
-            "34,41",
-            "35,63",
-            "34,57"
-          ],
-          "partOf": "400m Fri"
+            "38,74",
+            "42,32"
+          ]
         },
         {
-          "Tid": "2.19,44",
-          "Dato": "07.02.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
+          "Tid": "1.21,65",
+          "Dato": "18.04.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
           "D": "D",
           "RK": "",
           "RA": "",
-          "pid": "3873608",
+          "pid": "4151394",
           "splits": [
-            "31,41",
-            "35,55",
-            "36,00",
-            "36,48"
+            "37,60",
+            "44,05"
           ],
-          "partOf": "400m Fri"
-        },
+          "partOf": "200m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "200m Fri",
+      "races": [
         {
           "Tid": "2.27,81",
           "Dato": "07.06.2025",
@@ -3831,44 +3748,95 @@
             "32,12",
             "30,75"
           ]
+        },
+        {
+          "Tid": "2.11,81",
+          "Dato": "03.05.2026",
+          "Sted": "Drammen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "7",
+          "RA": "154",
+          "pid": "4164406",
+          "splits": [
+            "29,90",
+            "34,11",
+            "34,19",
+            "33,61"
+          ]
+        },
+        {
+          "Tid": "2.14,09",
+          "Dato": "10.04.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4144330",
+          "splits": [
+            "30,0",
+            "34,18",
+            "34,50",
+            "35,41"
+          ],
+          "partOf": "400m Fri"
+        },
+        {
+          "Tid": "2.14,25",
+          "Dato": "14.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4192817",
+          "splits": [
+            "31,34",
+            "35,21",
+            "34,42",
+            "33,28"
+          ]
+        },
+        {
+          "Tid": "2.15,02",
+          "Dato": "29.05.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4175162",
+          "splits": [
+            "30,41",
+            "34,41",
+            "35,63",
+            "34,57"
+          ],
+          "partOf": "400m Fri"
+        },
+        {
+          "Tid": "2.19,44",
+          "Dato": "07.02.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4094868",
+          "splits": [
+            "31,41",
+            "35,55",
+            "36,00",
+            "36,48"
+          ],
+          "partOf": "400m Fri"
         }
       ]
     },
     {
       "distanse": "200m Individuell medley",
       "races": [
-        {
-          "Tid": "2.19,40",
-          "Dato": "31.05.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "8",
-          "RA": "88",
-          "pid": "3954401",
-          "splits": [
-            "31,53",
-            "35,31",
-            "40,86",
-            "31,70"
-          ]
-        },
-        {
-          "Tid": "2.22,28",
-          "Dato": "12.04.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3923402",
-          "splits": [
-            "31,0",
-            "35,98",
-            "40,66",
-            "34,64"
-          ]
-        },
         {
           "Tid": "2.28,92",
           "Dato": "22.11.2025",
@@ -3886,22 +3854,6 @@
           ]
         },
         {
-          "Tid": "2.29,06",
-          "Dato": "07.02.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3873522",
-          "splits": [
-            "32,03",
-            "38,98",
-            "43,14",
-            "34,91"
-          ]
-        },
-        {
           "Tid": "2.29,95",
           "Dato": "02.11.2025",
           "Sted": "Tønsberg",
@@ -3915,22 +3867,6 @@
             "39,16",
             "43,28",
             "35,02"
-          ]
-        },
-        {
-          "Tid": "2.34,53",
-          "Dato": "13.06.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "9",
-          "RA": "145",
-          "pid": "3973305",
-          "splits": [
-            "33,55",
-            "41,67",
-            "44,66",
-            "34,65"
           ]
         },
         {
@@ -4124,60 +4060,76 @@
             "41,74",
             "35,32"
           ]
-        }
-      ]
-    },
-    {
-      "distanse": "200m Rygg",
-      "races": [
+        },
         {
-          "Tid": "2.20,03",
-          "Dato": "29.05.2026",
+          "Tid": "2.19,40",
+          "Dato": "31.05.2026",
           "Sted": "Fredrikstad",
           "Basseng": "25m",
           "D": "",
           "RK": "8",
-          "RA": "82",
-          "pid": "3953351",
+          "RA": "93",
+          "pid": "4174546",
           "splits": [
-            "33,07",
-            "36,12",
-            "36,29",
-            "34,55"
+            "31,53",
+            "35,31",
+            "40,86",
+            "31,70"
           ]
         },
         {
-          "Tid": "2.22,82",
+          "Tid": "2.22,28",
           "Dato": "12.04.2026",
           "Sted": "Horten",
           "Basseng": "25m",
           "D": "",
           "RK": "",
           "RA": "",
-          "pid": "3922384",
+          "pid": "4143745",
           "splits": [
-            "33,07",
-            "36,07",
-            "37,21",
-            "36,47"
+            "31,0",
+            "35,98",
+            "40,66",
+            "34,64"
           ]
         },
         {
-          "Tid": "2.24,79",
-          "Dato": "15.03.2026",
-          "Sted": "Porsgrunn",
+          "Tid": "2.29,06",
+          "Dato": "07.02.2026",
+          "Sted": "Horten",
           "Basseng": "25m",
           "D": "",
           "RK": "",
           "RA": "",
-          "pid": "3895006",
+          "pid": "4094780",
           "splits": [
-            "33,71",
-            "37,12",
-            "37,12",
-            "36,84"
+            "32,03",
+            "38,98",
+            "43,14",
+            "34,91"
           ]
         },
+        {
+          "Tid": "2.34,53",
+          "Dato": "13.06.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "9",
+          "RA": "145",
+          "pid": "4193422",
+          "splits": [
+            "33,55",
+            "41,67",
+            "44,66",
+            "34,65"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "200m Rygg",
+      "races": [
         {
           "Tid": "2.34,92",
           "Dato": "07.06.2025",
@@ -4385,60 +4337,60 @@
             "36,64",
             "35,63"
           ]
+        },
+        {
+          "Tid": "2.20,03",
+          "Dato": "29.05.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "8",
+          "RA": "85",
+          "pid": "4173496",
+          "splits": [
+            "33,07",
+            "36,12",
+            "36,29",
+            "34,55"
+          ]
+        },
+        {
+          "Tid": "2.22,82",
+          "Dato": "12.04.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4142727",
+          "splits": [
+            "33,07",
+            "36,07",
+            "37,21",
+            "36,47"
+          ]
+        },
+        {
+          "Tid": "2.24,79",
+          "Dato": "15.03.2026",
+          "Sted": "Porsgrunn",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4115551",
+          "splits": [
+            "33,71",
+            "37,12",
+            "37,12",
+            "36,84"
+          ]
         }
       ]
     },
     {
       "distanse": "200m Bryst",
       "races": [
-        {
-          "Tid": "2.38,43",
-          "Dato": "30.05.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "10",
-          "RA": "104",
-          "pid": "3953745",
-          "splits": [
-            "37,0",
-            "41,86",
-            "40,41",
-            "39,16"
-          ]
-        },
-        {
-          "Tid": "2.41,31",
-          "Dato": "11.04.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3922768",
-          "splits": [
-            "36,74",
-            "42,04",
-            "41,28",
-            "41,25"
-          ]
-        },
-        {
-          "Tid": "2.48,81",
-          "Dato": "18.04.2026",
-          "Sted": "Bergen",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "5",
-          "RA": "82",
-          "pid": "3931119",
-          "splits": [
-            "37,60",
-            "44,05",
-            "43,74",
-            "43,42"
-          ]
-        },
         {
           "Tid": "2.51,80",
           "Dato": "12.10.2025",
@@ -4614,72 +4566,60 @@
             "42,54",
             "41,15"
           ]
+        },
+        {
+          "Tid": "2.38,43",
+          "Dato": "30.05.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "10",
+          "RA": "109",
+          "pid": "4173890",
+          "splits": [
+            "37,0",
+            "41,86",
+            "40,41",
+            "39,16"
+          ]
+        },
+        {
+          "Tid": "2.41,31",
+          "Dato": "11.04.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4143111",
+          "splits": [
+            "36,74",
+            "42,04",
+            "41,28",
+            "41,25"
+          ]
+        },
+        {
+          "Tid": "2.48,81",
+          "Dato": "18.04.2026",
+          "Sted": "Bergen",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "5",
+          "RA": "82",
+          "pid": "4151392",
+          "splits": [
+            "37,60",
+            "44,05",
+            "43,74",
+            "43,42"
+          ]
         }
       ]
     },
     {
       "distanse": "400m Fri",
       "races": [
-        {
-          "Tid": "4.29,54",
-          "Dato": "29.05.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "14",
-          "RA": "146",
-          "pid": "3955014",
-          "splits": [
-            "30,41",
-            "34,41",
-            "35,63",
-            "34,57",
-            "33,40",
-            "33,72",
-            "34,48",
-            "32,92"
-          ]
-        },
-        {
-          "Tid": "4.31,42",
-          "Dato": "10.04.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3923984",
-          "splits": [
-            "30,0",
-            "34,18",
-            "34,50",
-            "35,41",
-            "33,90",
-            "34,52",
-            "35,01",
-            "33,90"
-          ]
-        },
-        {
-          "Tid": "4.36,61",
-          "Dato": "07.02.2026",
-          "Sted": "Horten",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3873605",
-          "splits": [
-            "31,41",
-            "35,55",
-            "36,00",
-            "36,48",
-            "34,18",
-            "34,69",
-            "34,80",
-            "33,50"
-          ]
-        },
         {
           "Tid": "4.57,89",
           "Dato": "07.06.2025",
@@ -4840,32 +4780,72 @@
             "46,41",
             "44,06"
           ]
+        },
+        {
+          "Tid": "4.29,54",
+          "Dato": "29.05.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "14",
+          "RA": "151",
+          "pid": "4175159",
+          "splits": [
+            "30,41",
+            "34,41",
+            "35,63",
+            "34,57",
+            "33,40",
+            "33,72",
+            "34,48",
+            "32,92"
+          ]
+        },
+        {
+          "Tid": "4.31,42",
+          "Dato": "10.04.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4144327",
+          "splits": [
+            "30,0",
+            "34,18",
+            "34,50",
+            "35,41",
+            "33,90",
+            "34,52",
+            "35,01",
+            "33,90"
+          ]
+        },
+        {
+          "Tid": "4.36,61",
+          "Dato": "07.02.2026",
+          "Sted": "Horten",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4094865",
+          "splits": [
+            "31,41",
+            "35,55",
+            "36,00",
+            "36,48",
+            "34,18",
+            "34,69",
+            "34,80",
+            "33,50"
+          ]
         }
       ]
     },
     {
       "distanse": "400m Individuell medley",
       "races": [
-        {
-          "Tid": "5.12,51",
-          "Dato": "14.03.2026",
-          "Sted": "Porsgrunn",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "8",
-          "RA": "75",
-          "pid": "3895811",
-          "splits": [
-            "34,05",
-            "38,42",
-            "41,18",
-            "40,14",
-            "42,91",
-            "43,07",
-            "37,26",
-            "35,48"
-          ]
-        },
         {
           "Tid": "5.33,04",
           "Dato": "10.10.2025",
@@ -4884,6 +4864,26 @@
             "48,14",
             "40,34",
             "38,13"
+          ]
+        },
+        {
+          "Tid": "5.12,51",
+          "Dato": "14.03.2026",
+          "Sted": "Porsgrunn",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "8",
+          "RA": "78",
+          "pid": "4116360",
+          "splits": [
+            "34,05",
+            "38,42",
+            "41,18",
+            "40,14",
+            "42,91",
+            "43,07",
+            "37,26",
+            "35,48"
           ]
         }
       ]

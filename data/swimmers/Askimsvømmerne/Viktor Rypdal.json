@@ -4,21 +4,11 @@
   "club": "Askimsvømmerne",
   "birthYear": 2012,
   "gender": "male",
-  "timestamp": "2026-11-29T22:23:42.221Z",
+  "timestamp": "2026-11-30T15:13:33.019Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
       "races": [
-        {
-          "Tid": "31,84",
-          "Dato": "06.06.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "50m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3961294"
-        },
         {
           "Tid": "42,69",
           "Dato": "08.09.2024",
@@ -39,6 +29,16 @@
           "RA": "1365",
           "pid": "4240901",
           "partOf": "100m Fri"
+        },
+        {
+          "Tid": "31,84",
+          "Dato": "06.06.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "50m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4181478"
         }
       ]
     },
@@ -76,17 +76,6 @@
       "distanse": "100m Fri",
       "races": [
         {
-          "Tid": "1.13,51",
-          "Dato": "06.06.2026",
-          "Sted": "Fredrikstad",
-          "Basseng": "50m",
-          "D": "F",
-          "RK": "",
-          "RA": "",
-          "pid": "3963429",
-          "splits": []
-        },
-        {
           "Tid": "1.12,71",
           "Dato": "10.10.2026",
           "Sted": "Sarpsborg",
@@ -99,6 +88,17 @@
             "35,42",
             "37,29"
           ]
+        },
+        {
+          "Tid": "1.13,51",
+          "Dato": "06.06.2026",
+          "Sted": "Fredrikstad",
+          "Basseng": "50m",
+          "D": "F",
+          "RK": "",
+          "RA": "",
+          "pid": "4183640",
+          "splits": []
         }
       ]
     },

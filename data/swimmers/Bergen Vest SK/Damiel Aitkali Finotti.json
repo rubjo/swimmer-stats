@@ -4,7 +4,7 @@
   "club": "Bergen Vest SK",
   "birthYear": 2014,
   "gender": "male",
-  "timestamp": "2026-11-29T20:50:14.508Z",
+  "timestamp": "2026-11-30T13:33:37.750Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -47,8 +47,8 @@
           "Sted": "Bergen",
           "Basseng": "50m",
           "D": "D",
-          "RK": "111",
-          "RA": "1200",
+          "RK": "",
+          "RA": "",
           "pid": "4192531",
           "partOf": "200m Fri"
         },
@@ -182,8 +182,8 @@
           "Sted": "Bergen",
           "Basseng": "50m",
           "D": "D",
-          "RK": "52",
-          "RA": "705",
+          "RK": "",
+          "RA": "",
           "pid": "4192055",
           "partOf": "200m Bryst"
         },
@@ -243,7 +243,7 @@
           "Basseng": "25m",
           "D": "",
           "RK": "146",
-          "RA": "1164",
+          "RA": "1170",
           "pid": "4083706"
         }
       ]
@@ -332,20 +332,6 @@
       "distanse": "100m Fri",
       "races": [
         {
-          "Tid": "1.45,15",
-          "Dato": "30.05.2026",
-          "Sted": "Slåtthaug",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3951813",
-          "splits": [
-            "50,95",
-            "54,20"
-          ]
-        },
-        {
           "Tid": "1.46,44",
           "Dato": "25.09.2026",
           "Sted": "Bergen",
@@ -395,8 +381,8 @@
           "Sted": "Bergen",
           "Basseng": "50m",
           "D": "D",
-          "RK": "99",
-          "RA": "1052",
+          "RK": "",
+          "RA": "",
           "pid": "4192532",
           "splits": [
             "50,97",
@@ -433,6 +419,20 @@
             "55,73"
           ],
           "partOf": "400m Fri"
+        },
+        {
+          "Tid": "1.45,15",
+          "Dato": "30.05.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4171927",
+          "splits": [
+            "50,95",
+            "54,20"
+          ]
         }
       ]
     },

@@ -4,7 +4,7 @@
   "club": "Bergen Vest SK",
   "birthYear": 2015,
   "gender": "female",
-  "timestamp": "2026-11-29T21:20:18.630Z",
+  "timestamp": "2026-11-30T13:47:55.998Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -19,17 +19,6 @@
           "RA": "2270",
           "pid": "3876649",
           "partOf": "100m Fri"
-        },
-        {
-          "Tid": "1.03,63",
-          "Dato": "30.01.2026",
-          "Sted": "Stemmemyren",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3876455",
-          "partOf": "200m Fri"
         },
         {
           "Tid": "45,31",
@@ -61,23 +50,23 @@
           "RA": "",
           "pid": "4280863",
           "partOf": "400m Fri"
+        },
+        {
+          "Tid": "1.03,63",
+          "Dato": "30.01.2026",
+          "Sted": "Stemmemyren",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4080542",
+          "partOf": "200m Fri"
         }
       ]
     },
     {
       "distanse": "50m Bryst",
       "races": [
-        {
-          "Tid": "59,70",
-          "Dato": "30.05.2026",
-          "Sted": "Slåtthaug",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "217",
-          "RA": "1737",
-          "pid": "3952395",
-          "partOf": "200m Bryst"
-        },
         {
           "Tid": "1.01,81",
           "Dato": "22.11.2026",
@@ -88,6 +77,17 @@
           "RA": "",
           "pid": "4279910",
           "partOf": "100m Bryst"
+        },
+        {
+          "Tid": "59,70",
+          "Dato": "30.05.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "221",
+          "RA": "1765",
+          "pid": "4172533",
+          "partOf": "200m Bryst"
         }
       ]
     },
@@ -100,9 +100,9 @@
           "Sted": "Slåtthaug",
           "Basseng": "25m",
           "D": "",
-          "RK": "186",
-          "RA": "1634",
-          "pid": "3951533"
+          "RK": "190",
+          "RA": "1655",
+          "pid": "4171636"
         }
       ]
     },
@@ -124,21 +124,6 @@
           ]
         },
         {
-          "Tid": "2.12,89",
-          "Dato": "30.01.2026",
-          "Sted": "Stemmemyren",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3876456",
-          "splits": [
-            "1.03,63",
-            "1.09,26"
-          ],
-          "partOf": "200m Fri"
-        },
-        {
           "Tid": "1.53,08",
           "Dato": "22.11.2026",
           "Sted": "Ågotnes",
@@ -152,6 +137,21 @@
             "1.00,39"
           ],
           "partOf": "400m Fri"
+        },
+        {
+          "Tid": "2.12,89",
+          "Dato": "30.01.2026",
+          "Sted": "Stemmemyren",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4080543",
+          "splits": [
+            "1.03,63",
+            "1.09,26"
+          ],
+          "partOf": "200m Fri"
         }
       ]
     },
@@ -198,9 +198,9 @@
           "Sted": "Slåtthaug",
           "Basseng": "25m",
           "D": "",
-          "RK": "173",
-          "RA": "1096",
-          "pid": "3951779",
+          "RK": "177",
+          "RA": "1125",
+          "pid": "4171893",
           "splits": [
             "1.02,50",
             "1.08,66"
@@ -217,9 +217,9 @@
           "Sted": "Slåtthaug",
           "Basseng": "25m",
           "D": "",
-          "RK": "133",
-          "RA": "1152",
-          "pid": "3952394",
+          "RK": "140",
+          "RA": "1175",
+          "pid": "4172532",
           "splits": [
             "59,70",
             "1.10,33",

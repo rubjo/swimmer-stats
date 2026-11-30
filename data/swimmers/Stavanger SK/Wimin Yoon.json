@@ -4,42 +4,11 @@
   "club": "Stavanger SK",
   "birthYear": 2014,
   "gender": "female",
-  "timestamp": "2026-11-29T22:03:02.728Z",
+  "timestamp": "2026-11-30T15:25:23.292Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
       "races": [
-        {
-          "Tid": "40,80",
-          "Dato": "10.05.2026",
-          "Sted": "Stavanger",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3946736"
-        },
-        {
-          "Tid": "42,76",
-          "Dato": "25.04.2026",
-          "Sted": "Sandnes",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3933569"
-        },
-        {
-          "Tid": "43,41",
-          "Dato": "09.05.2026",
-          "Sted": "Stavanger",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3948112",
-          "partOf": "200m Fri"
-        },
         {
           "Tid": "35,21",
           "Dato": "27.09.2026",
@@ -114,33 +83,43 @@
           "RA": "",
           "pid": "4216581",
           "partOf": "200m Fri"
+        },
+        {
+          "Tid": "40,80",
+          "Dato": "10.05.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4166903"
+        },
+        {
+          "Tid": "42,76",
+          "Dato": "25.04.2026",
+          "Sted": "Sandnes",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4153792"
+        },
+        {
+          "Tid": "43,41",
+          "Dato": "09.05.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4168281",
+          "partOf": "200m Fri"
         }
       ]
     },
     {
       "distanse": "50m Butterfly",
       "races": [
-        {
-          "Tid": "46,20",
-          "Dato": "09.05.2026",
-          "Sted": "Stavanger",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3946246"
-        },
-        {
-          "Tid": "47,47",
-          "Dato": "27.06.2026",
-          "Sted": "Stavanger",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3979423",
-          "partOf": "100m Butterfly"
-        },
         {
           "Tid": "41,03",
           "Dato": "27.09.2026",
@@ -161,34 +140,33 @@
           "RA": "",
           "pid": "4216686",
           "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "46,20",
+          "Dato": "09.05.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4166410"
+        },
+        {
+          "Tid": "47,47",
+          "Dato": "27.06.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4199511",
+          "partOf": "100m Butterfly"
         }
       ]
     },
     {
       "distanse": "50m Bryst",
       "races": [
-        {
-          "Tid": "48,56",
-          "Dato": "10.05.2026",
-          "Sted": "Stavanger",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3947139",
-          "partOf": "100m Bryst"
-        },
-        {
-          "Tid": "51,13",
-          "Dato": "25.04.2026",
-          "Sted": "Sandnes",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3934004",
-          "partOf": "100m Bryst"
-        },
         {
           "Tid": "43,78",
           "Dato": "26.09.2026",
@@ -230,27 +208,34 @@
           "RA": "",
           "pid": "4271707",
           "partOf": "100m Bryst"
+        },
+        {
+          "Tid": "48,56",
+          "Dato": "10.05.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4167308",
+          "partOf": "100m Bryst"
+        },
+        {
+          "Tid": "51,13",
+          "Dato": "25.04.2026",
+          "Sted": "Sandnes",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4154236",
+          "partOf": "100m Bryst"
         }
       ]
     },
     {
       "distanse": "100m Fri",
       "races": [
-        {
-          "Tid": "1.32,18",
-          "Dato": "09.05.2026",
-          "Sted": "Stavanger",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3948113",
-          "splits": [
-            "43,41",
-            "48,77"
-          ],
-          "partOf": "200m Fri"
-        },
         {
           "Tid": "1.17,93",
           "Dato": "27.09.2026",
@@ -323,40 +308,27 @@
             "46,28"
           ],
           "partOf": "200m Fri"
+        },
+        {
+          "Tid": "1.32,18",
+          "Dato": "09.05.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4168282",
+          "splits": [
+            "43,41",
+            "48,77"
+          ],
+          "partOf": "200m Fri"
         }
       ]
     },
     {
       "distanse": "100m Bryst",
       "races": [
-        {
-          "Tid": "1.43,36",
-          "Dato": "10.05.2026",
-          "Sted": "Stavanger",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3947138",
-          "splits": [
-            "48,56",
-            "54,80"
-          ]
-        },
-        {
-          "Tid": "1.47,69",
-          "Dato": "25.04.2026",
-          "Sted": "Sandnes",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3934003",
-          "splits": [
-            "51,13",
-            "56,56"
-          ]
-        },
         {
           "Tid": "1.34,80",
           "Dato": "17.10.2026",
@@ -385,28 +357,40 @@
             "45,76",
             "49,43"
           ]
+        },
+        {
+          "Tid": "1.43,36",
+          "Dato": "10.05.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4167307",
+          "splits": [
+            "48,56",
+            "54,80"
+          ]
+        },
+        {
+          "Tid": "1.47,69",
+          "Dato": "25.04.2026",
+          "Sted": "Sandnes",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4154235",
+          "splits": [
+            "51,13",
+            "56,56"
+          ]
         }
       ]
     },
     {
       "distanse": "200m Fri",
       "races": [
-        {
-          "Tid": "3.09,95",
-          "Dato": "09.05.2026",
-          "Sted": "Stavanger",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3948111",
-          "splits": [
-            "43,41",
-            "48,77",
-            "50,35",
-            "47,42"
-          ]
-        },
         {
           "Tid": "2.54,18",
           "Dato": "08.11.2026",
@@ -456,26 +440,28 @@
             "46,72"
           ],
           "partOf": "400m Fri"
+        },
+        {
+          "Tid": "3.09,95",
+          "Dato": "09.05.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4168280",
+          "splits": [
+            "43,41",
+            "48,77",
+            "50,35",
+            "47,42"
+          ]
         }
       ]
     },
     {
       "distanse": "100m Individuell medley",
       "races": [
-        {
-          "Tid": "1.33,28",
-          "Dato": "27.06.2026",
-          "Sted": "Stavanger",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3979699",
-          "splits": [
-            "45,19",
-            "48,09"
-          ]
-        },
         {
           "Tid": "1.30,81",
           "Dato": "13.09.2026",
@@ -489,6 +475,20 @@
             "43,99",
             "46,82"
           ]
+        },
+        {
+          "Tid": "1.33,28",
+          "Dato": "27.06.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4199789",
+          "splits": [
+            "45,19",
+            "48,09"
+          ]
         }
       ]
     },
@@ -501,9 +501,9 @@
           "Sted": "Stavanger",
           "Basseng": "25m",
           "D": "",
-          "RK": "74",
-          "RA": "768",
-          "pid": "3979422",
+          "RK": "77",
+          "RA": "789",
+          "pid": "4199510",
           "splits": [
             "47,47",
             "54,71"

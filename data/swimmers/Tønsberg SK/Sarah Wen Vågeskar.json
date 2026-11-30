@@ -4,42 +4,11 @@
   "club": "Tønsberg SK",
   "birthYear": 2015,
   "gender": "female",
-  "timestamp": "2026-11-29T21:56:15.860Z",
+  "timestamp": "2026-11-30T15:15:10.466Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
       "races": [
-        {
-          "Tid": "40,66",
-          "Dato": "30.05.2026",
-          "Sted": "Tønsberg",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3950786"
-        },
-        {
-          "Tid": "40,79",
-          "Dato": "25.04.2026",
-          "Sted": "Sandefjord",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3937467"
-        },
-        {
-          "Tid": "42,64",
-          "Dato": "25.04.2026",
-          "Sted": "Sandefjord",
-          "Basseng": "25m",
-          "D": "D",
-          "RK": "",
-          "RA": "",
-          "pid": "3937805",
-          "partOf": "100m Fri"
-        },
         {
           "Tid": "39,00",
           "Dato": "01.11.2026",
@@ -122,22 +91,43 @@
           "RA": "",
           "pid": "4278479",
           "partOf": "100m Fri"
-        }
-      ]
-    },
-    {
-      "distanse": "50m Butterfly",
-      "races": [
+        },
         {
-          "Tid": "49,44",
+          "Tid": "40,66",
           "Dato": "30.05.2026",
           "Sted": "Tønsberg",
           "Basseng": "25m",
           "D": "",
           "RK": "",
           "RA": "",
-          "pid": "3950451"
+          "pid": "4170881"
         },
+        {
+          "Tid": "40,79",
+          "Dato": "25.04.2026",
+          "Sted": "Sandefjord",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4157814"
+        },
+        {
+          "Tid": "42,64",
+          "Dato": "25.04.2026",
+          "Sted": "Sandefjord",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4158152",
+          "partOf": "100m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Butterfly",
+      "races": [
         {
           "Tid": "44,07",
           "Dato": "01.11.2026",
@@ -199,6 +189,16 @@
           "RA": "",
           "pid": "4279070",
           "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "49,44",
+          "Dato": "30.05.2026",
+          "Sted": "Tønsberg",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4170542"
         }
       ]
     },
@@ -211,29 +211,15 @@
           "Sted": "Tønsberg",
           "Basseng": "25m",
           "D": "",
-          "RK": "246",
-          "RA": "1845",
-          "pid": "3950650"
+          "RK": "249",
+          "RA": "1872",
+          "pid": "4170743"
         }
       ]
     },
     {
       "distanse": "100m Fri",
       "races": [
-        {
-          "Tid": "1.31,86",
-          "Dato": "25.04.2026",
-          "Sted": "Sandefjord",
-          "Basseng": "25m",
-          "D": "",
-          "RK": "",
-          "RA": "",
-          "pid": "3937804",
-          "splits": [
-            "42,64",
-            "49,22"
-          ]
-        },
         {
           "Tid": "1.28,40",
           "Dato": "31.10.2026",
@@ -274,6 +260,20 @@
           "splits": [
             "42,19",
             "47,19"
+          ]
+        },
+        {
+          "Tid": "1.31,86",
+          "Dato": "25.04.2026",
+          "Sted": "Sandefjord",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4158151",
+          "splits": [
+            "42,64",
+            "49,22"
           ]
         }
       ]
