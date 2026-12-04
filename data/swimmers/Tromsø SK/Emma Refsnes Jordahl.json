@@ -4,7 +4,7 @@
   "club": "Tromsø SK",
   "birthYear": 2015,
   "gender": "female",
-  "timestamp": "2026-12-02T03:00:13.232Z",
+  "timestamp": "2026-12-04T08:49:32.934Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -15,8 +15,8 @@
           "Sted": "Sortland",
           "Basseng": "25m",
           "D": "",
-          "RK": "271",
-          "RA": "2212",
+          "RK": "",
+          "RA": "",
           "pid": "4264278"
         },
         {
@@ -28,6 +28,16 @@
           "RK": "",
           "RA": "",
           "pid": "4264825"
+        },
+        {
+          "Tid": "50,23",
+          "Dato": "28.11.2026",
+          "Sted": "Bjerkvik",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "267",
+          "RA": "2187",
+          "pid": "4286843"
         }
       ]
     },
@@ -41,8 +51,23 @@
           "Basseng": "25m",
           "D": "",
           "RK": "256",
-          "RA": "1895",
+          "RA": "1896",
           "pid": "4264199"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Rygg",
+      "races": [
+        {
+          "Tid": "1.04,38",
+          "Dato": "28.11.2026",
+          "Sted": "Bjerkvik",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "199",
+          "RA": "1537",
+          "pid": "4286819"
         }
       ]
     }
