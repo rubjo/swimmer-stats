@@ -1,0 +1,384 @@
+{
+  "swimmerId": "50731",
+  "name": "Odin Gustafson",
+  "club": "OI Svømming",
+  "birthYear": 2008,
+  "gender": "female",
+  "timestamp": "2026-12-04T20:37:16.809Z",
+  "disciplines": [
+    {
+      "distanse": "50m Fri",
+      "races": [
+        {
+          "Tid": "43,01",
+          "Dato": "01.11.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "286",
+          "RA": "1858",
+          "pid": "4287069"
+        },
+        {
+          "Tid": "43,84",
+          "Dato": "07.11.2026",
+          "Sted": "Bremnes",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4287073"
+        },
+        {
+          "Tid": "45,62",
+          "Dato": "08.11.2026",
+          "Sted": "Bremnes",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4287076",
+          "partOf": "100m Fri"
+        },
+        {
+          "Tid": "45,90",
+          "Dato": "06.09.2026",
+          "Sted": "Åstveit",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4287041"
+        },
+        {
+          "Tid": "47,73",
+          "Dato": "27.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4287048",
+          "partOf": "100m Fri"
+        },
+        {
+          "Tid": "51,20",
+          "Dato": "25.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4287056",
+          "partOf": "400m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Rygg",
+      "races": [
+        {
+          "Tid": "53,99",
+          "Dato": "05.09.2026",
+          "Sted": "Åstveit",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "214",
+          "RA": "1378",
+          "pid": "4287040"
+        },
+        {
+          "Tid": "55,57",
+          "Dato": "08.11.2026",
+          "Sted": "Bremnes",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4287072"
+        },
+        {
+          "Tid": "57,06",
+          "Dato": "31.10.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4287067"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Butterfly",
+      "races": [
+        {
+          "Tid": "56,60",
+          "Dato": "07.11.2026",
+          "Sted": "Bremnes",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "257",
+          "RA": "1580",
+          "pid": "4287071"
+        },
+        {
+          "Tid": "59,05",
+          "Dato": "26.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4287045"
+        },
+        {
+          "Tid": "1.06,69",
+          "Dato": "06.09.2026",
+          "Sted": "Åstveit",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4287043",
+          "partOf": "100m Butterfly"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Bryst",
+      "races": [
+        {
+          "Tid": "1.00,48",
+          "Dato": "31.10.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "288",
+          "RA": "1792",
+          "pid": "4287068"
+        },
+        {
+          "Tid": "1.05,83",
+          "Dato": "27.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4287052",
+          "partOf": "200m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "1.39,81",
+          "Dato": "08.11.2026",
+          "Sted": "Bremnes",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "272",
+          "RA": "1660",
+          "pid": "4287075",
+          "splits": [
+            "45,62",
+            "54,19"
+          ]
+        },
+        {
+          "Tid": "1.42,64",
+          "Dato": "27.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4287047",
+          "splits": [
+            "47,73",
+            "54,91"
+          ]
+        },
+        {
+          "Tid": "1.49,53",
+          "Dato": "25.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4287057",
+          "splits": [
+            "51,20",
+            "58,33"
+          ],
+          "partOf": "400m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Individuell medley",
+      "races": [
+        {
+          "Tid": "1.57,27",
+          "Dato": "08.11.2026",
+          "Sted": "Bremnes",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "225",
+          "RA": "1355",
+          "pid": "4287077",
+          "splits": [
+            "56,23",
+            "1.01,04"
+          ]
+        },
+        {
+          "Tid": "1.59,12",
+          "Dato": "26.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4287049",
+          "splits": [
+            "56,03",
+            "1.03,09"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "2.20,47",
+          "Dato": "27.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "270",
+          "RA": "1598",
+          "pid": "4287053",
+          "splits": [
+            "1.05,83",
+            "1.14,64"
+          ],
+          "partOf": "200m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Butterfly",
+      "races": [
+        {
+          "Tid": "2.29,34",
+          "Dato": "06.09.2026",
+          "Sted": "Åstveit",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "215",
+          "RA": "1168",
+          "pid": "4287042",
+          "splits": [
+            "1.06,69",
+            "1.22,65"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "200m Fri",
+      "races": [
+        {
+          "Tid": "3.49,65",
+          "Dato": "25.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "244",
+          "RA": "1470",
+          "pid": "4287058",
+          "splits": [
+            "51,20",
+            "58,33",
+            "59,72",
+            "1.00,40"
+          ],
+          "partOf": "400m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "200m Rygg",
+      "races": [
+        {
+          "Tid": "4.18,39",
+          "Dato": "26.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "223",
+          "RA": "1116",
+          "pid": "4287050",
+          "splits": [
+            "59,90",
+            "1.07,45",
+            "1.08,51",
+            "1.02,53"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "200m Bryst",
+      "races": [
+        {
+          "Tid": "4.53,79",
+          "Dato": "27.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "246",
+          "RA": "1245",
+          "pid": "4287051",
+          "splits": [
+            "1.05,83",
+            "1.14,64",
+            "1.16,23",
+            "1.17,09"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "400m Fri",
+      "races": [
+        {
+          "Tid": "7.50,00",
+          "Dato": "25.09.2026",
+          "Sted": "Bergen",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "224",
+          "RA": "1220",
+          "pid": "4287055",
+          "splits": [
+            "51,20",
+            "58,33",
+            "59,72",
+            "1.00,40",
+            "1.00,42",
+            "1.01,21",
+            "59,88",
+            "58,84"
+          ]
+        }
+      ]
+    }
+  ]
+}

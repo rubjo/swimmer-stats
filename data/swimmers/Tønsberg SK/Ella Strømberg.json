@@ -1,0 +1,55 @@
+{
+  "swimmerId": "56000",
+  "name": "Ella Strømberg",
+  "club": "Tønsberg SK",
+  "birthYear": 2012,
+  "gender": "female",
+  "timestamp": "2026-12-04T20:40:59.738Z",
+  "disciplines": [
+    {
+      "distanse": "50m Fri",
+      "races": [
+        {
+          "Tid": "44,05",
+          "Dato": "31.10.2026",
+          "Sted": "Tønsberg",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "275",
+          "RA": "1923",
+          "pid": "4287065",
+          "partOf": "100m Fri"
+        },
+        {
+          "Tid": "45,08",
+          "Dato": "31.10.2026",
+          "Sted": "Tønsberg",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4287063"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "1.43,75",
+          "Dato": "31.10.2026",
+          "Sted": "Tønsberg",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "269",
+          "RA": "1736",
+          "pid": "4287064",
+          "splits": [
+            "44,05",
+            "59,70"
+          ]
+        }
+      ]
+    }
+  ]
+}
