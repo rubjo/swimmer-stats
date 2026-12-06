@@ -4,7 +4,7 @@
   "club": "OI Svømming",
   "birthYear": 2011,
   "gender": "male",
-  "timestamp": "2026-12-06T08:52:00.401Z",
+  "timestamp": "2026-12-06T22:50:34.638Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -35,9 +35,19 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "128",
-          "RA": "859",
+          "RK": "129",
+          "RA": "869",
           "pid": "4258764"
+        },
+        {
+          "Tid": "30,55",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4290973"
         }
       ]
     },
@@ -70,6 +80,41 @@
           "splits": [
             "51,93",
             "58,93"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "50m Bryst",
+      "races": [
+        {
+          "Tid": "42,92",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "152",
+          "RA": "883",
+          "pid": "4292196",
+          "partOf": "100m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "1.32,75",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "135",
+          "RA": "672",
+          "pid": "4292195",
+          "splits": [
+            "42,92",
+            "49,83"
           ]
         }
       ]

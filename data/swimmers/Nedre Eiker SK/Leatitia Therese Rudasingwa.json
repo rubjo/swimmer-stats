@@ -4,7 +4,7 @@
   "club": "Nedre Eiker SK",
   "birthYear": 2013,
   "gender": "female",
-  "timestamp": "2026-12-06T08:43:00.700Z",
+  "timestamp": "2026-12-06T22:29:04.926Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -15,8 +15,8 @@
           "Sted": "Kongsberg",
           "Basseng": "25m",
           "D": "",
-          "RK": "260",
-          "RA": "1693",
+          "RK": "",
+          "RA": "",
           "pid": "4237731"
         },
         {
@@ -39,6 +39,27 @@
           "RK": "",
           "RA": "",
           "pid": "4238079",
+          "partOf": "100m Fri"
+        },
+        {
+          "Tid": "37,36",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "211",
+          "RA": "1415",
+          "pid": "4291189"
+        },
+        {
+          "Tid": "41,06",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4292910",
           "partOf": "100m Fri"
         }
       ]
@@ -73,6 +94,20 @@
             "42,27",
             "51,98"
           ]
+        },
+        {
+          "Tid": "1.28,20",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "223",
+          "RA": "1349",
+          "pid": "4292909",
+          "splits": [
+            "41,06",
+            "47,14"
+          ]
         }
       ]
     },
@@ -85,9 +120,24 @@
           "Sted": "Kongsberg",
           "Basseng": "25m",
           "D": "",
-          "RK": "193",
-          "RA": "1198",
+          "RK": "197",
+          "RA": "1231",
           "pid": "4237577"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Bryst",
+      "races": [
+        {
+          "Tid": "49,41",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "204",
+          "RA": "1219",
+          "pid": "4290845"
         }
       ]
     }

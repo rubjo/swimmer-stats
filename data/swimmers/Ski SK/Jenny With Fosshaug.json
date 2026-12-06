@@ -1,0 +1,128 @@
+{
+  "swimmerId": "41933",
+  "name": "Jenny With Fosshaug",
+  "club": "Ski SK",
+  "birthYear": 2013,
+  "gender": "female",
+  "timestamp": "2026-12-06T20:16:50.757Z",
+  "disciplines": [
+    {
+      "distanse": "50m Fri",
+      "races": [
+        {
+          "Tid": "38,55",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "231",
+          "RA": "1529",
+          "pid": "4291444"
+        },
+        {
+          "Tid": "39,89",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4293111",
+          "partOf": "100m Fri"
+        },
+        {
+          "Tid": "41,13",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4294590",
+          "partOf": "400m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "1.26,66",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "211",
+          "RA": "1285",
+          "pid": "4293110",
+          "splits": [
+            "39,89",
+            "46,77"
+          ]
+        },
+        {
+          "Tid": "1.31,06",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4294591",
+          "splits": [
+            "41,13",
+            "49,93"
+          ],
+          "partOf": "400m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "200m Fri",
+      "races": [
+        {
+          "Tid": "3.14,43",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "201",
+          "RA": "1154",
+          "pid": "4294592",
+          "splits": [
+            "41,13",
+            "49,93",
+            "51,49",
+            "51,88"
+          ],
+          "partOf": "400m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "400m Fri",
+      "races": [
+        {
+          "Tid": "6.35,38",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "179",
+          "RA": "974",
+          "pid": "4294589",
+          "splits": [
+            "41,13",
+            "49,93",
+            "51,49",
+            "51,88",
+            "52,23",
+            "50,94",
+            "49,97",
+            "47,81"
+          ]
+        }
+      ]
+    }
+  ]
+}

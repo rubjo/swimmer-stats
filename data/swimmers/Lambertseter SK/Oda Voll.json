@@ -4,7 +4,7 @@
   "club": "Lambertseter SK",
   "birthYear": 2015,
   "gender": "female",
-  "timestamp": "2026-12-06T09:21:13.356Z",
+  "timestamp": "2026-12-06T23:07:01.202Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -285,6 +285,17 @@
           "RK": "",
           "RA": "",
           "pid": "4067274"
+        },
+        {
+          "Tid": "56,14",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "169",
+          "RA": "1599",
+          "pid": "4291828",
+          "partOf": "100m Butterfly"
         }
       ]
     },
@@ -554,8 +565,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "125",
-          "RA": "1093",
+          "RK": "127",
+          "RA": "1097",
           "pid": "4259884",
           "splits": [
             "1.00,67",
@@ -591,8 +602,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "132",
-          "RA": "1155",
+          "RK": "135",
+          "RA": "1174",
           "pid": "4260239",
           "splits": [
             "1.00,80",
@@ -612,8 +623,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "124",
-          "RA": "1216",
+          "RK": "131",
+          "RA": "1234",
           "pid": "4261328",
           "splits": [
             "52,58",
@@ -624,6 +635,25 @@
             "1.00,14",
             "59,36",
             "54,01"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Butterfly",
+      "races": [
+        {
+          "Tid": "2.05,39",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "114",
+          "RA": "1154",
+          "pid": "4291827",
+          "splits": [
+            "56,14",
+            "1.09,25"
           ]
         }
       ]

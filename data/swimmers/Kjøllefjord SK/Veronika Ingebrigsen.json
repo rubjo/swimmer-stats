@@ -4,7 +4,7 @@
   "club": "Kjøllefjord SK",
   "birthYear": 2013,
   "gender": "female",
-  "timestamp": "2026-08-16T11:05:50.462Z",
+  "timestamp": "2026-12-06T20:59:14.668Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -18,6 +18,27 @@
           "RK": "",
           "RA": "",
           "pid": "3837014"
+        },
+        {
+          "Tid": "40,20",
+          "Dato": "05.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "262",
+          "RA": "1686",
+          "pid": "4289534"
+        },
+        {
+          "Tid": "45,13",
+          "Dato": "05.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4289938",
+          "partOf": "200m Fri"
         }
       ]
     },
@@ -48,6 +69,106 @@
           "RK": "",
           "RA": "",
           "pid": "3837013"
+        },
+        {
+          "Tid": "52,76",
+          "Dato": "05.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "252",
+          "RA": "1468",
+          "pid": "4289681",
+          "partOf": "100m Bryst"
+        },
+        {
+          "Tid": "54,81",
+          "Dato": "06.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4289449"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "1.37,89",
+          "Dato": "05.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "273",
+          "RA": "1641",
+          "pid": "4289939",
+          "splits": [
+            "45,13",
+            "52,76"
+          ],
+          "partOf": "200m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Individuell medley",
+      "races": [
+        {
+          "Tid": "1.46,02",
+          "Dato": "06.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "210",
+          "RA": "1216",
+          "pid": "4289733",
+          "splits": [
+            "50,02",
+            "56,00"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "1.56,13",
+          "Dato": "05.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "240",
+          "RA": "1306",
+          "pid": "4289680",
+          "splits": [
+            "52,76",
+            "1.03,37"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "200m Fri",
+      "races": [
+        {
+          "Tid": "3.31,52",
+          "Dato": "05.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "236",
+          "RA": "1366",
+          "pid": "4289937",
+          "splits": [
+            "45,13",
+            "52,76",
+            "58,87",
+            "54,76"
+          ]
         }
       ]
     }

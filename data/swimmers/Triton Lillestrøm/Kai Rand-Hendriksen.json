@@ -4,7 +4,7 @@
   "club": "Triton Lillestrøm",
   "birthYear": 2015,
   "gender": "male",
-  "timestamp": "2026-12-06T08:42:20.733Z",
+  "timestamp": "2026-12-06T22:25:31.892Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -57,8 +57,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "115",
-          "RA": "1859",
+          "RK": "118",
+          "RA": "1876",
           "pid": "4258792"
         }
       ]
@@ -111,8 +111,8 @@
           "Sted": "Skjetten",
           "Basseng": "25m",
           "D": "",
-          "RK": "92",
-          "RA": "1616",
+          "RK": "99",
+          "RA": "1630",
           "pid": "4223216",
           "splits": [
             "45,02",
@@ -137,6 +137,20 @@
             "55,84",
             "1.03,25"
           ]
+        },
+        {
+          "Tid": "1.54,00",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "83",
+          "RA": "845",
+          "pid": "4292082",
+          "splits": [
+            "53,42",
+            "1.00,58"
+          ]
         }
       ]
     },
@@ -149,8 +163,8 @@
           "Sted": "Skjetten",
           "Basseng": "25m",
           "D": "",
-          "RK": "78",
-          "RA": "1103",
+          "RK": "79",
+          "RA": "1117",
           "pid": "4223279",
           "splits": [
             "54,46",
@@ -168,9 +182,24 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "83",
-          "RA": "1158",
+          "RK": "86",
+          "RA": "1188",
           "pid": "4258421"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Butterfly",
+      "races": [
+        {
+          "Tid": "1.02,79",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "111",
+          "RA": "1600",
+          "pid": "4290187"
         }
       ]
     }

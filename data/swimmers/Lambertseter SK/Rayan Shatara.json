@@ -4,7 +4,7 @@
   "club": "Lambertseter SK",
   "birthYear": 2013,
   "gender": "male",
-  "timestamp": "2026-12-06T07:57:00.806Z",
+  "timestamp": "2026-12-06T22:17:24.528Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -36,9 +36,20 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "199",
-          "RA": "1712",
+          "RK": "202",
+          "RA": "1727",
           "pid": "4258740"
+        },
+        {
+          "Tid": "40,55",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4292846",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -51,8 +62,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "182",
-          "RA": "1429",
+          "RK": "186",
+          "RA": "1447",
           "pid": "4258534"
         }
       ]
@@ -66,13 +77,42 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "178",
-          "RA": "1447",
+          "RK": "",
+          "RA": "",
           "pid": "4259518",
           "splits": [
             "41,50",
             "47,65"
           ]
+        },
+        {
+          "Tid": "1.27,39",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "176",
+          "RA": "1414",
+          "pid": "4292845",
+          "splits": [
+            "40,55",
+            "46,84"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "50m Butterfly",
+      "races": [
+        {
+          "Tid": "55,20",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "174",
+          "RA": "1524",
+          "pid": "4290258"
         }
       ]
     }

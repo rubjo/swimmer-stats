@@ -4,7 +4,7 @@
   "club": "Lambertseter SK",
   "birthYear": 2015,
   "gender": "male",
-  "timestamp": "2026-12-06T07:24:35.255Z",
+  "timestamp": "2026-12-06T20:47:46.456Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -52,8 +52,8 @@
           "Sted": "Skjetten",
           "Basseng": "25m",
           "D": "D",
-          "RK": "52",
-          "RA": "1297",
+          "RK": "56",
+          "RA": "1317",
           "pid": "4223039",
           "partOf": "100m Bryst"
         },
@@ -133,8 +133,8 @@
           "Sted": "Skjetten",
           "Basseng": "25m",
           "D": "",
-          "RK": "37",
-          "RA": "1058",
+          "RK": "38",
+          "RA": "1078",
           "pid": "4223038",
           "splits": [
             "52,35",
@@ -200,9 +200,20 @@
           "Sted": "Skjetten",
           "Basseng": "25m",
           "D": "",
-          "RK": "94",
-          "RA": "1518",
+          "RK": "",
+          "RA": "",
           "pid": "4222738"
+        },
+        {
+          "Tid": "56,02",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "99",
+          "RA": "1534",
+          "pid": "4291670",
+          "partOf": "100m Butterfly"
         }
       ]
     },
@@ -215,8 +226,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "88",
-          "RA": "848",
+          "RK": "89",
+          "RA": "869",
           "pid": "4259182",
           "splits": [
             "59,05",
@@ -234,14 +245,33 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "45",
-          "RA": "905",
+          "RK": "48",
+          "RA": "917",
           "pid": "4259989",
           "splits": [
             "59,51",
             "1.02,76",
             "1.02,22",
             "58,81"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Butterfly",
+      "races": [
+        {
+          "Tid": "2.02,19",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "57",
+          "RA": "1065",
+          "pid": "4291669",
+          "splits": [
+            "56,02",
+            "1.06,17"
           ]
         }
       ]

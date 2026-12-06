@@ -4,7 +4,7 @@
   "club": "Sandnes SLK",
   "birthYear": 2012,
   "gender": "female",
-  "timestamp": "2026-12-06T06:53:14.345Z",
+  "timestamp": "2026-12-06T20:17:25.443Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -214,8 +214,8 @@
           "Sted": "Stavanger",
           "Basseng": "25m",
           "D": "",
-          "RK": "77",
-          "RA": "541",
+          "RK": "78",
+          "RA": "552",
           "pid": "4227358"
         }
       ]
@@ -303,9 +303,19 @@
           "Sted": "Stavanger",
           "Basseng": "25m",
           "D": "",
-          "RK": "67",
-          "RA": "465",
+          "RK": "",
+          "RA": "",
           "pid": "4226907"
+        },
+        {
+          "Tid": "34,33",
+          "Dato": "06.12.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "67",
+          "RA": "448",
+          "pid": "4288693"
         }
       ]
     },
@@ -368,8 +378,8 @@
           "Sted": "Stavanger",
           "Basseng": "25m",
           "D": "",
-          "RK": "50",
-          "RA": "287",
+          "RK": "53",
+          "RA": "298",
           "pid": "4227031"
         }
       ]
@@ -528,6 +538,40 @@
             "43,82",
             "45,14",
             "42,91"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "50m Bryst",
+      "races": [
+        {
+          "Tid": "46,77",
+          "Dato": "06.12.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "175",
+          "RA": "977",
+          "pid": "4288970"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Individuell medley",
+      "races": [
+        {
+          "Tid": "1.24,52",
+          "Dato": "06.12.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "109",
+          "RA": "566",
+          "pid": "4289281",
+          "splits": [
+            "37,12",
+            "47,40"
           ]
         }
       ]

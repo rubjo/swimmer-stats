@@ -4,7 +4,7 @@
   "club": "OI Svømming",
   "birthYear": 2014,
   "gender": "female",
-  "timestamp": "2026-12-06T08:38:13.463Z",
+  "timestamp": "2026-12-06T22:16:40.620Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -15,9 +15,31 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "20",
-          "RA": "693",
+          "RK": "26",
+          "RA": "707",
           "pid": "4258863"
+        },
+        {
+          "Tid": "34,72",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4292902",
+          "partOf": "100m Fri"
+        },
+        {
+          "Tid": "37,30",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4294320",
+          "partOf": "400m Fri"
         }
       ]
     },
@@ -30,9 +52,31 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "D",
-          "RK": "46",
-          "RA": "791",
+          "RK": "50",
+          "RA": "810",
           "pid": "4260828",
+          "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "40,22",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4291774",
+          "partOf": "100m Butterfly"
+        },
+        {
+          "Tid": "40,78",
+          "Dato": "04.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4293816",
           "partOf": "200m Individuell medley"
         }
       ]
@@ -46,8 +90,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "35",
-          "RA": "621",
+          "RK": "37",
+          "RA": "634",
           "pid": "4258624"
         },
         {
@@ -60,6 +104,17 @@
           "RA": "",
           "pid": "4260151",
           "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "45,39",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4292414",
+          "partOf": "100m Bryst"
         }
       ]
     },
@@ -72,14 +127,28 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "D",
-          "RK": "113",
-          "RA": "914",
+          "RK": "",
+          "RA": "",
           "pid": "4260152",
           "splits": [
             "48,02",
             "57,26"
           ],
           "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "1.37,47",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "50",
+          "RA": "634",
+          "pid": "4292413",
+          "splits": [
+            "45,39",
+            "52,08"
+          ]
         }
       ]
     },
@@ -113,14 +182,30 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "68",
-          "RA": "671",
+          "RK": "",
+          "RA": "",
           "pid": "4260827",
           "splits": [
             "38,86",
             "46,20",
             "1.03,33",
             "44,95"
+          ]
+        },
+        {
+          "Tid": "3.04,55",
+          "Dato": "04.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "38",
+          "RA": "545",
+          "pid": "4293815",
+          "splits": [
+            "40,78",
+            "46,66",
+            "55,41",
+            "41,70"
           ]
         }
       ]
@@ -134,14 +219,114 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "94",
-          "RA": "724",
+          "RK": "97",
+          "RA": "735",
           "pid": "4260150",
           "splits": [
             "48,02",
             "57,26",
             "59,42",
             "55,15"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "1.13,92",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "44",
+          "RA": "734",
+          "pid": "4292901",
+          "splits": [
+            "34,72",
+            "39,20"
+          ]
+        },
+        {
+          "Tid": "1.21,14",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4294321",
+          "splits": [
+            "37,30",
+            "43,84"
+          ],
+          "partOf": "400m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Butterfly",
+      "races": [
+        {
+          "Tid": "1.32,75",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "45",
+          "RA": "615",
+          "pid": "4291773",
+          "splits": [
+            "40,22",
+            "52,53"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "200m Fri",
+      "races": [
+        {
+          "Tid": "2.53,04",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "66",
+          "RA": "804",
+          "pid": "4294322",
+          "splits": [
+            "37,30",
+            "43,84",
+            "45,85",
+            "46,05"
+          ],
+          "partOf": "400m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "400m Fri",
+      "races": [
+        {
+          "Tid": "5.51,04",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "53",
+          "RA": "625",
+          "pid": "4294319",
+          "splits": [
+            "37,30",
+            "43,84",
+            "45,85",
+            "46,05",
+            "45,72",
+            "45,96",
+            "45,24",
+            "41,08"
           ]
         }
       ]

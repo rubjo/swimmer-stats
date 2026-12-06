@@ -4,7 +4,7 @@
   "club": "Lambertseter SK",
   "birthYear": 2015,
   "gender": "male",
-  "timestamp": "2026-12-06T08:06:00.269Z",
+  "timestamp": "2026-12-06T21:37:24.098Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -90,6 +90,28 @@
           "RK": "110",
           "RA": "1586",
           "pid": "4179540"
+        },
+        {
+          "Tid": "52,04",
+          "Dato": "04.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "78",
+          "RA": "1462",
+          "pid": "4293792",
+          "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "53,99",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4291678",
+          "partOf": "100m Butterfly"
         }
       ]
     },
@@ -102,8 +124,8 @@
           "Sted": "Sarpsborg",
           "Basseng": "25m",
           "D": "D",
-          "RK": "139",
-          "RA": "1786",
+          "RK": "141",
+          "RA": "1792",
           "pid": "4241872",
           "splits": [
             "51,38",
@@ -155,8 +177,8 @@
           "Sted": "Sarpsborg",
           "Basseng": "25m",
           "D": "D",
-          "RK": "104",
-          "RA": "1366",
+          "RK": "106",
+          "RA": "1376",
           "pid": "4241873",
           "splits": [
             "51,38",
@@ -177,8 +199,8 @@
           "Sted": "Sarpsborg",
           "Basseng": "25m",
           "D": "",
-          "RK": "61",
-          "RA": "917",
+          "RK": "62",
+          "RA": "922",
           "pid": "4241227",
           "splits": [
             "56,52",
@@ -198,8 +220,8 @@
           "Sted": "Sarpsborg",
           "Basseng": "25m",
           "D": "",
-          "RK": "81",
-          "RA": "1078",
+          "RK": "83",
+          "RA": "1094",
           "pid": "4241870",
           "splits": [
             "51,38",
@@ -223,8 +245,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "D",
-          "RK": "151",
-          "RA": "1680",
+          "RK": "153",
+          "RA": "1699",
           "pid": "4260002",
           "partOf": "200m Bryst"
         }
@@ -239,8 +261,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "D",
-          "RK": "130",
-          "RA": "1399",
+          "RK": "132",
+          "RA": "1415",
           "pid": "4260003",
           "splits": [
             "1.09,23",
@@ -259,14 +281,54 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "95",
-          "RA": "1050",
+          "RK": "100",
+          "RA": "1065",
           "pid": "4260001",
           "splits": [
             "1.09,23",
             "1.18,60",
             "1.20,12",
             "1.16,02"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Butterfly",
+      "races": [
+        {
+          "Tid": "1.59,15",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "54",
+          "RA": "1057",
+          "pid": "4291677",
+          "splits": [
+            "53,99",
+            "1.05,16"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "200m Individuell medley",
+      "races": [
+        {
+          "Tid": "3.49,86",
+          "Dato": "04.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "68",
+          "RA": "961",
+          "pid": "4293791",
+          "splits": [
+            "52,04",
+            "55,47",
+            "1.13,13",
+            "49,22"
           ]
         }
       ]

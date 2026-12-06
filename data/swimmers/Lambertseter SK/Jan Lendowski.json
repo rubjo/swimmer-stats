@@ -4,7 +4,7 @@
   "club": "Lambertseter SK",
   "birthYear": 2015,
   "gender": "male",
-  "timestamp": "2026-12-06T07:10:45.384Z",
+  "timestamp": "2026-12-06T21:48:33.538Z",
   "disciplines": [
     {
       "distanse": "50m Bryst",
@@ -15,8 +15,8 @@
           "Sted": "Jessheim",
           "Basseng": "25m",
           "D": "D",
-          "RK": "116",
-          "RA": "1547",
+          "RK": "118",
+          "RA": "1562",
           "pid": "4269797",
           "partOf": "200m Bryst"
         }
@@ -31,9 +31,20 @@
           "Sted": "Jessheim",
           "Basseng": "25m",
           "D": "",
-          "RK": "114",
-          "RA": "1605",
+          "RK": "",
+          "RA": "",
           "pid": "4268184"
+        },
+        {
+          "Tid": "1.07,02",
+          "Dato": "04.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "116",
+          "RA": "1620",
+          "pid": "4293788",
+          "partOf": "200m Individuell medley"
         }
       ]
     },
@@ -46,8 +57,8 @@
           "Sted": "Jessheim",
           "Basseng": "25m",
           "D": "D",
-          "RK": "96",
-          "RA": "1289",
+          "RK": "98",
+          "RA": "1307",
           "pid": "4269798",
           "splits": [
             "59,08",
@@ -66,8 +77,8 @@
           "Sted": "Jessheim",
           "Basseng": "25m",
           "D": "",
-          "RK": "73",
-          "RA": "956",
+          "RK": "74",
+          "RA": "960",
           "pid": "4269600",
           "splits": [
             "1.01,59",
@@ -87,14 +98,35 @@
           "Sted": "Jessheim",
           "Basseng": "25m",
           "D": "",
-          "RK": "75",
-          "RA": "998",
+          "RK": "80",
+          "RA": "1016",
           "pid": "4269796",
           "splits": [
             "59,08",
             "1.08,18",
             "1.13,09",
             "1.05,51"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "200m Individuell medley",
+      "races": [
+        {
+          "Tid": "4.27,59",
+          "Dato": "04.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "87",
+          "RA": "1017",
+          "pid": "4293787",
+          "splits": [
+            "1.07,02",
+            "1.10,46",
+            "1.10,61",
+            "59,50"
           ]
         }
       ]

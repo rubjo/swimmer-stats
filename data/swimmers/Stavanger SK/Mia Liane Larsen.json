@@ -4,7 +4,7 @@
   "club": "Stavanger SK",
   "birthYear": 2015,
   "gender": "female",
-  "timestamp": "2026-12-06T07:14:21.926Z",
+  "timestamp": "2026-12-06T21:28:31.237Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -15,9 +15,49 @@
           "Sted": "Stavanger",
           "Basseng": "25m",
           "D": "",
-          "RK": "278",
-          "RA": "2234",
+          "RK": "",
+          "RA": "",
           "pid": "4227320"
+        },
+        {
+          "Tid": "50,10",
+          "Dato": "06.12.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "273",
+          "RA": "2219",
+          "pid": "4289130"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Bryst",
+      "races": [
+        {
+          "Tid": "57,56",
+          "Dato": "06.12.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "209",
+          "RA": "1727",
+          "pid": "4288940"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Rygg",
+      "races": [
+        {
+          "Tid": "58,74",
+          "Dato": "06.12.2026",
+          "Sted": "Stavanger",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "192",
+          "RA": "1497",
+          "pid": "4288801"
         }
       ]
     }

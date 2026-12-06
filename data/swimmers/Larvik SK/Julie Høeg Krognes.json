@@ -4,7 +4,7 @@
   "club": "Larvik SK",
   "birthYear": 2014,
   "gender": "female",
-  "timestamp": "2026-12-06T08:02:28.987Z",
+  "timestamp": "2026-12-06T21:46:05.841Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -145,6 +145,27 @@
           "RK": "",
           "RA": "",
           "pid": "4095012"
+        },
+        {
+          "Tid": "34,14",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "74",
+          "RA": "1026",
+          "pid": "4291218"
+        },
+        {
+          "Tid": "36,02",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4292938",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -197,9 +218,29 @@
           "Sted": "Sandefjord",
           "Basseng": "25m",
           "D": "F",
-          "RK": "22",
-          "RA": "528",
+          "RK": "",
+          "RA": "",
           "pid": "4279377"
+        },
+        {
+          "Tid": "37,20",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "13",
+          "RA": "439",
+          "pid": "4290591"
+        },
+        {
+          "Tid": "37,84",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4290588"
         }
       ]
     },
@@ -338,10 +379,20 @@
           "Sted": "Sandefjord",
           "Basseng": "25m",
           "D": "D",
-          "RK": "51",
-          "RA": "820",
+          "RK": "",
+          "RA": "",
           "pid": "4279086",
           "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "39,23",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "56",
+          "RA": "835",
+          "pid": "4290311"
         }
       ]
     },
@@ -481,9 +532,20 @@
           "Sted": "Sandefjord",
           "Basseng": "25m",
           "D": "D",
-          "RK": "91",
-          "RA": "917",
+          "RK": "",
+          "RA": "",
           "pid": "4278831",
+          "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "45,95",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "87",
+          "RA": "893",
+          "pid": "4293462",
           "partOf": "200m Bryst"
         }
       ]
@@ -593,6 +655,20 @@
             "47,40"
           ],
           "partOf": "200m Fri"
+        },
+        {
+          "Tid": "1.17,62",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "77",
+          "RA": "917",
+          "pid": "4292937",
+          "splits": [
+            "36,02",
+            "41,60"
+          ]
         }
       ]
     },
@@ -675,8 +751,8 @@
           "Sted": "Sandefjord",
           "Basseng": "25m",
           "D": "",
-          "RK": "16",
-          "RA": "362",
+          "RK": "17",
+          "RA": "370",
           "pid": "4278302",
           "splits": [
             "39,24",
@@ -917,12 +993,27 @@
           "Sted": "Sandefjord",
           "Basseng": "25m",
           "D": "D",
-          "RK": "74",
-          "RA": "753",
+          "RK": "",
+          "RA": "",
           "pid": "4278832",
           "splits": [
             "46,42",
             "54,36"
+          ],
+          "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "1.36,94",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "47",
+          "RA": "611",
+          "pid": "4293463",
+          "splits": [
+            "45,95",
+            "50,99"
           ],
           "partOf": "200m Bryst"
         }
@@ -1125,8 +1216,8 @@
           "Sted": "Sandefjord",
           "Basseng": "25m",
           "D": "",
-          "RK": "27",
-          "RA": "491",
+          "RK": "28",
+          "RA": "503",
           "pid": "4279085",
           "splits": [
             "39,24",
@@ -1194,14 +1285,30 @@
           "Sted": "Sandefjord",
           "Basseng": "25m",
           "D": "",
-          "RK": "50",
-          "RA": "543",
+          "RK": "",
+          "RA": "",
           "pid": "4278830",
           "splits": [
             "46,42",
             "54,36",
             "54,79",
             "53,30"
+          ]
+        },
+        {
+          "Tid": "3.23,03",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "36",
+          "RA": "461",
+          "pid": "4293461",
+          "splits": [
+            "45,95",
+            "50,99",
+            "52,85",
+            "53,24"
           ]
         }
       ]

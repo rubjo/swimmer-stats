@@ -4,7 +4,7 @@
   "club": "Lakselv SK",
   "birthYear": 2012,
   "gender": "female",
-  "timestamp": "2026-11-30T14:53:13.075Z",
+  "timestamp": "2026-12-06T22:31:39.183Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -29,6 +29,16 @@
           "RA": "",
           "pid": "4188134",
           "partOf": "100m Fri"
+        },
+        {
+          "Tid": "40,40",
+          "Dato": "05.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "261",
+          "RA": "1706",
+          "pid": "4289521"
         }
       ]
     },
@@ -77,6 +87,27 @@
           "splits": [
             "59,41",
             "1.08,15"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "200m Rygg",
+      "races": [
+        {
+          "Tid": "3.59,56",
+          "Dato": "05.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "209",
+          "RA": "1083",
+          "pid": "4289763",
+          "splits": [
+            "55,42",
+            "1.00,38",
+            "1.05,47",
+            "58,29"
           ]
         }
       ]

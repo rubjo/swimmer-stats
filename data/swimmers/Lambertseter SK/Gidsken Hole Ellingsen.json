@@ -4,7 +4,7 @@
   "club": "Lambertseter SK",
   "birthYear": 2015,
   "gender": "female",
-  "timestamp": "2026-12-06T09:01:35.222Z",
+  "timestamp": "2026-12-06T20:44:40.266Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -15,8 +15,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "208",
-          "RA": "1991",
+          "RK": "216",
+          "RA": "2018",
           "pid": "4258898"
         },
         {
@@ -28,6 +28,41 @@
           "RK": "",
           "RA": "",
           "pid": "4268636"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Bryst",
+      "races": [
+        {
+          "Tid": "57,12",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "202",
+          "RA": "1705",
+          "pid": "4292490",
+          "partOf": "100m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "2.02,72",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "174",
+          "RA": "1449",
+          "pid": "4292489",
+          "splits": [
+            "57,12",
+            "1.05,60"
+          ]
         }
       ]
     }

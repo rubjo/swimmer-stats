@@ -4,7 +4,7 @@
   "club": "SK Speed",
   "birthYear": 2015,
   "gender": "male",
-  "timestamp": "2026-12-06T06:55:31.594Z",
+  "timestamp": "2026-12-06T21:36:29.183Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -250,6 +250,16 @@
           "RA": "",
           "pid": "4082070",
           "partOf": "200m Fri"
+        },
+        {
+          "Tid": "33,97",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "17",
+          "RA": "1277",
+          "pid": "4290953"
         }
       ]
     },
@@ -347,6 +357,17 @@
           "RA": "",
           "pid": "4198697",
           "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "43,95",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4291464",
+          "partOf": "100m Butterfly"
         }
       ]
     },
@@ -488,7 +509,7 @@
           "Basseng": "25m",
           "D": "",
           "RK": "10",
-          "RA": "928",
+          "RA": "941",
           "pid": "4258558"
         },
         {
@@ -574,6 +595,17 @@
           "RA": "",
           "pid": "4081933",
           "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "48,25",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4292177",
+          "partOf": "100m Bryst"
         }
       ]
     },
@@ -1052,6 +1084,20 @@
             "1.00,81"
           ],
           "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "1.40,94",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4292176",
+          "splits": [
+            "48,25",
+            "52,69"
+          ]
         }
       ]
     },
@@ -1272,8 +1318,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "35",
-          "RA": "897",
+          "RK": "38",
+          "RA": "910",
           "pid": "4261098",
           "splits": [
             "41,93",
@@ -1325,6 +1371,25 @@
             "53,90",
             "55,21",
             "51,95"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Butterfly",
+      "races": [
+        {
+          "Tid": "1.38,70",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "16",
+          "RA": "882",
+          "pid": "4291463",
+          "splits": [
+            "43,95",
+            "54,75"
           ]
         }
       ]

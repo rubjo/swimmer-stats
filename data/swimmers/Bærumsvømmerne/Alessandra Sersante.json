@@ -4,7 +4,7 @@
   "club": "Bærumsvømmerne",
   "birthYear": 2013,
   "gender": "female",
-  "timestamp": "2026-12-06T08:49:41.561Z",
+  "timestamp": "2026-12-06T22:35:50.259Z",
   "disciplines": [
     {
       "distanse": "100m Rygg",
@@ -62,6 +62,27 @@
           "RA": "",
           "pid": "4259621",
           "partOf": "100m Fri"
+        },
+        {
+          "Tid": "45,67",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4291316"
+        },
+        {
+          "Tid": "51,84",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4293024",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -74,8 +95,8 @@
           "Sted": "Sarpsborg",
           "Basseng": "25m",
           "D": "",
-          "RK": "223",
-          "RA": "1344",
+          "RK": "225",
+          "RA": "1364",
           "pid": "4241205",
           "splits": [
             "54,75",
@@ -94,7 +115,7 @@
           "Basseng": "25m",
           "D": "",
           "RK": "224",
-          "RA": "1126",
+          "RA": "1128",
           "pid": "4241290",
           "splits": [
             "59,74",
@@ -114,13 +135,57 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "285",
-          "RA": "1762",
+          "RK": "288",
+          "RA": "1771",
           "pid": "4259620",
           "splits": [
             "47,93",
             "57,26"
           ]
+        },
+        {
+          "Tid": "1.48,46",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4293023",
+          "splits": [
+            "51,84",
+            "56,62"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "50m Butterfly",
+      "races": [
+        {
+          "Tid": "52,15",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "243",
+          "RA": "1481",
+          "pid": "4290361"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Bryst",
+      "races": [
+        {
+          "Tid": "1.02,14",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "297",
+          "RA": "1883",
+          "pid": "4290891"
         }
       ]
     }

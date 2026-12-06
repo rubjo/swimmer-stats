@@ -4,7 +4,7 @@
   "club": "Nordlysbyen SLK",
   "birthYear": 2015,
   "gender": "female",
-  "timestamp": "2026-12-06T07:17:25.598Z",
+  "timestamp": "2026-12-06T21:55:48.301Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -15,9 +15,19 @@
           "Sted": "Hammerfest",
           "Basseng": "25m",
           "D": "",
-          "RK": "226",
-          "RA": "2036",
+          "RK": "",
+          "RA": "",
           "pid": "4247514"
+        },
+        {
+          "Tid": "41,73",
+          "Dato": "05.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "159",
+          "RA": "1799",
+          "pid": "4289514"
         }
       ]
     },
@@ -30,9 +40,28 @@
           "Sted": "Hammerfest",
           "Basseng": "25m",
           "D": "",
-          "RK": "195",
-          "RA": "1512",
+          "RK": "203",
+          "RA": "1545",
           "pid": "4247394"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Rygg",
+      "races": [
+        {
+          "Tid": "2.06,49",
+          "Dato": "06.12.2026",
+          "Sted": "Lakselv",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "174",
+          "RA": "1131",
+          "pid": "4289619",
+          "splits": [
+            "1.01,37",
+            "1.05,12"
+          ]
         }
       ]
     }

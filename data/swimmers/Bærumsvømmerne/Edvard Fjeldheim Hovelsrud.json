@@ -4,7 +4,7 @@
   "club": "Bærumsvømmerne",
   "birthYear": 2011,
   "gender": "male",
-  "timestamp": "2026-12-06T09:07:27.347Z",
+  "timestamp": "2026-12-06T20:53:35.136Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -15,8 +15,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "136",
-          "RA": "875",
+          "RK": "",
+          "RA": "",
           "pid": "4258694"
         },
         {
@@ -40,6 +40,27 @@
           "RA": "",
           "pid": "4260372",
           "partOf": "200m Fri"
+        },
+        {
+          "Tid": "29,67",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "131",
+          "RA": "873",
+          "pid": "4291035"
+        },
+        {
+          "Tid": "30,42",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4292761",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -52,9 +73,30 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "101",
-          "RA": "662",
+          "RK": "",
+          "RA": "",
           "pid": "4258242"
+        },
+        {
+          "Tid": "30,94",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "80",
+          "RA": "566",
+          "pid": "4290208"
+        },
+        {
+          "Tid": "34,16",
+          "Dato": "04.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4293727",
+          "partOf": "200m Individuell medley"
         }
       ]
     },
@@ -67,9 +109,30 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "145",
-          "RA": "819",
+          "RK": "",
+          "RA": "",
           "pid": "4258512"
+        },
+        {
+          "Tid": "39,54",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "116",
+          "RA": "671",
+          "pid": "4290775"
+        },
+        {
+          "Tid": "41,14",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4292290",
+          "partOf": "100m Bryst"
         }
       ]
     },
@@ -97,12 +160,26 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "146",
-          "RA": "886",
+          "RK": "",
+          "RA": "",
           "pid": "4259488",
           "splits": [
             "31,87",
             "37,83"
+          ]
+        },
+        {
+          "Tid": "1.06,01",
+          "Dato": "06.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "125",
+          "RA": "754",
+          "pid": "4292760",
+          "splits": [
+            "30,42",
+            "35,59"
           ]
         }
       ]
@@ -116,8 +193,8 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "113",
-          "RA": "634",
+          "RK": "114",
+          "RA": "639",
           "pid": "4259641",
           "splits": []
         }
@@ -132,14 +209,79 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "",
-          "RK": "140",
-          "RA": "759",
+          "RK": "141",
+          "RA": "771",
           "pid": "4260371",
           "splits": [
             "32,43",
             "40,48",
             "44,02",
             "43,23"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "50m Rygg",
+      "races": [
+        {
+          "Tid": "34,69",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "93",
+          "RA": "490",
+          "pid": "4290482"
+        },
+        {
+          "Tid": "34,84",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4290487"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "1.28,90",
+          "Dato": "05.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "116",
+          "RA": "580",
+          "pid": "4292289",
+          "splits": [
+            "41,14",
+            "47,76"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "200m Individuell medley",
+      "races": [
+        {
+          "Tid": "2.54,73",
+          "Dato": "04.12.2026",
+          "Sted": "Bekkestua",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "124",
+          "RA": "541",
+          "pid": "4293726",
+          "splits": [
+            "34,16",
+            "46,91",
+            "52,47",
+            "41,19"
           ]
         }
       ]
