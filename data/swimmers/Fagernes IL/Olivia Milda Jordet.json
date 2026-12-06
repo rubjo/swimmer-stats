@@ -4,7 +4,7 @@
   "club": "Fagernes IL",
   "birthYear": 2015,
   "gender": "female",
-  "timestamp": "2026-12-04T22:05:32.879Z",
+  "timestamp": "2026-12-06T07:57:38.711Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -15,9 +15,64 @@
           "Sted": "Gol",
           "Basseng": "25m",
           "D": "",
-          "RK": "186",
-          "RA": "1925",
+          "RK": "",
+          "RA": "",
           "pid": "4284026"
+        },
+        {
+          "Tid": "43,60",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "179",
+          "RA": "1897",
+          "pid": "4287275"
+        },
+        {
+          "Tid": "46,21",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4287457",
+          "partOf": "100m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Bryst",
+      "races": [
+        {
+          "Tid": "58,54",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "216",
+          "RA": "1748",
+          "pid": "4287188"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "1.41,70",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "175",
+          "RA": "1706",
+          "pid": "4287456",
+          "splits": [
+            "46,21",
+            "55,49"
+          ]
         }
       ]
     }

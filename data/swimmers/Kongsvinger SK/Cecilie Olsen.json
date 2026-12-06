@@ -4,7 +4,7 @@
   "club": "Kongsvinger SK",
   "birthYear": 2015,
   "gender": "female",
-  "timestamp": "2026-11-30T14:48:43.866Z",
+  "timestamp": "2026-12-06T07:38:12.348Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -38,6 +38,17 @@
           "RK": "",
           "RA": "",
           "pid": "4182374",
+          "partOf": "100m Fri"
+        },
+        {
+          "Tid": "50,42",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "270",
+          "RA": "2203",
+          "pid": "4287439",
           "partOf": "100m Fri"
         }
       ]
@@ -79,6 +90,17 @@
           "RK": "82",
           "RA": "939",
           "pid": "4181419"
+        },
+        {
+          "Tid": "1.00,17",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "230",
+          "RA": "1791",
+          "pid": "4287355",
+          "partOf": "100m Bryst"
         }
       ]
     },
@@ -97,6 +119,39 @@
           "splits": [
             "1.00,74",
             "1.06,51"
+          ]
+        },
+        {
+          "Tid": "1.50,22",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "212",
+          "RA": "1838",
+          "pid": "4287438",
+          "splits": [
+            "50,42",
+            "59,80"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "2.10,25",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "197",
+          "RA": "1521",
+          "pid": "4287354",
+          "splits": [
+            "1.00,17",
+            "1.10,08"
           ]
         }
       ]

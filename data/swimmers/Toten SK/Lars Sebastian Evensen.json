@@ -4,7 +4,7 @@
   "club": "Toten SK",
   "birthYear": 2013,
   "gender": "male",
-  "timestamp": "2026-12-04T21:20:21.509Z",
+  "timestamp": "2026-12-06T09:04:52.757Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -15,9 +15,30 @@
           "Sted": "Manglerud",
           "Basseng": "25m",
           "D": "D",
-          "RK": "233",
-          "RA": "2041",
+          "RK": "",
+          "RA": "",
           "pid": "4259545",
+          "partOf": "100m Fri"
+        },
+        {
+          "Tid": "43,73",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "219",
+          "RA": "1883",
+          "pid": "4287237"
+        },
+        {
+          "Tid": "45,62",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4287410",
           "partOf": "100m Fri"
         }
       ]
@@ -32,8 +53,19 @@
           "Basseng": "25m",
           "D": "",
           "RK": "199",
-          "RA": "1538",
+          "RA": "1544",
           "pid": "4258567"
+        },
+        {
+          "Tid": "1.00,72",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4287345",
+          "partOf": "100m Bryst"
         }
       ]
     },
@@ -52,6 +84,39 @@
           "splits": [
             "49,74",
             "1.00,16"
+          ]
+        },
+        {
+          "Tid": "1.38,89",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "211",
+          "RA": "1670",
+          "pid": "4287409",
+          "splits": [
+            "45,62",
+            "53,27"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "2.09,90",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "172",
+          "RA": "1316",
+          "pid": "4287344",
+          "splits": [
+            "1.00,72",
+            "1.09,18"
           ]
         }
       ]

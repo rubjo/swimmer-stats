@@ -1,0 +1,70 @@
+{
+  "swimmerId": "52403",
+  "name": "Viktor Lisichenko",
+  "club": "Elverum Svømming",
+  "birthYear": 2010,
+  "gender": "male",
+  "timestamp": "2026-12-06T06:50:37.452Z",
+  "disciplines": [
+    {
+      "distanse": "50m Fri",
+      "races": [
+        {
+          "Tid": "34,46",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "174",
+          "RA": "1302",
+          "pid": "4287198"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Bryst",
+      "races": [
+        {
+          "Tid": "41,52",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "135",
+          "RA": "775",
+          "pid": "4287134"
+        },
+        {
+          "Tid": "43,44",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4287323",
+          "partOf": "100m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "1.35,74",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "130",
+          "RA": "729",
+          "pid": "4287322",
+          "splits": [
+            "43,44",
+            "52,30"
+          ]
+        }
+      ]
+    }
+  ]
+}

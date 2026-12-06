@@ -4,7 +4,7 @@
   "club": "Fagernes IL",
   "birthYear": 2015,
   "gender": "male",
-  "timestamp": "2026-12-04T22:11:04.234Z",
+  "timestamp": "2026-12-06T07:57:50.672Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -25,8 +25,8 @@
           "Sted": "Gol",
           "Basseng": "25m",
           "D": "",
-          "RK": "165",
-          "RA": "2046",
+          "RK": "",
+          "RA": "",
           "pid": "4277561"
         },
         {
@@ -48,6 +48,37 @@
           "RK": "",
           "RA": "",
           "pid": "4117972"
+        },
+        {
+          "Tid": "48,52",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "159",
+          "RA": "2028",
+          "pid": "4287208"
+        },
+        {
+          "Tid": "50,31",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "F",
+          "RK": "",
+          "RA": "",
+          "pid": "4287600"
+        },
+        {
+          "Tid": "51,43",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4287380",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -83,6 +114,40 @@
           "RK": "",
           "RA": "",
           "pid": "4181166"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Bryst",
+      "races": [
+        {
+          "Tid": "1.13,56",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "154",
+          "RA": "1695",
+          "pid": "4287139"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "1.54,40",
+          "Dato": "05.12.2026",
+          "Sted": "Elverum",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "149",
+          "RA": "1815",
+          "pid": "4287379",
+          "splits": [
+            "51,43",
+            "1.02,97"
+          ]
         }
       ]
     }
