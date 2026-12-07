@@ -4,7 +4,7 @@
   "club": "Bømlo SK",
   "birthYear": 2013,
   "gender": "male",
-  "timestamp": "2026-12-06T20:37:49.742Z",
+  "timestamp": "2026-12-07T07:56:43.014Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -52,7 +52,7 @@
           "Basseng": "25m",
           "D": "",
           "RK": "125",
-          "RA": "993",
+          "RA": "996",
           "pid": "4266718"
         }
       ]
@@ -66,9 +66,30 @@
           "Sted": "Bremnes",
           "Basseng": "25m",
           "D": "",
-          "RK": "139",
-          "RA": "1158",
+          "RK": "",
+          "RA": "",
           "pid": "4266785"
+        },
+        {
+          "Tid": "47,43",
+          "Dato": "05.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "131",
+          "RA": "1111",
+          "pid": "4296323"
+        },
+        {
+          "Tid": "51,56",
+          "Dato": "06.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4297181",
+          "partOf": "200m Bryst"
         }
       ]
     },
@@ -82,11 +103,86 @@
           "Basseng": "25m",
           "D": "",
           "RK": "167",
-          "RA": "1387",
+          "RA": "1391",
           "pid": "4267146",
           "splits": [
             "40,06",
             "46,06"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "50m Butterfly",
+      "races": [
+        {
+          "Tid": "44,64",
+          "Dato": "05.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "138",
+          "RA": "1287",
+          "pid": "4296139"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Rygg",
+      "races": [
+        {
+          "Tid": "1.38,46",
+          "Dato": "06.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "88",
+          "RA": "672",
+          "pid": "4296506",
+          "splits": [
+            "47,13",
+            "51,33"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "1.52,03",
+          "Dato": "06.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "150",
+          "RA": "1102",
+          "pid": "4297182",
+          "splits": [
+            "51,56",
+            "1.00,47"
+          ],
+          "partOf": "200m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "200m Bryst",
+      "races": [
+        {
+          "Tid": "3.52,01",
+          "Dato": "06.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "128",
+          "RA": "847",
+          "pid": "4297180",
+          "splits": [
+            "51,56",
+            "1.00,47",
+            "1.02,20",
+            "57,78"
           ]
         }
       ]

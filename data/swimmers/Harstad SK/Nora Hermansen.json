@@ -4,7 +4,7 @@
   "club": "Harstad SK",
   "birthYear": 2014,
   "gender": "female",
-  "timestamp": "2026-12-06T20:47:15.560Z",
+  "timestamp": "2026-12-07T08:22:29.285Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -16,8 +16,29 @@
           "Basseng": "25m",
           "D": "",
           "RK": "332",
-          "RA": "2406",
+          "RA": "2410",
           "pid": "4286838"
+        },
+        {
+          "Tid": "1.28,27",
+          "Dato": "05.12.2026",
+          "Sted": "Finnsnes",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4295335"
+        },
+        {
+          "Tid": "1.36,65",
+          "Dato": "06.12.2026",
+          "Sted": "Finnsnes",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4295520",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -30,9 +51,57 @@
           "Sted": "Bjerkvik",
           "Basseng": "25m",
           "D": "",
-          "RK": "243",
-          "RA": "1625",
+          "RK": "",
+          "RA": "",
           "pid": "4286815"
+        },
+        {
+          "Tid": "1.15,27",
+          "Dato": "06.12.2026",
+          "Sted": "Finnsnes",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "243",
+          "RA": "1627",
+          "pid": "4295242"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Rygg",
+      "races": [
+        {
+          "Tid": "2.44,32",
+          "Dato": "06.12.2026",
+          "Sted": "Finnsnes",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "187",
+          "RA": "1208",
+          "pid": "4295394",
+          "splits": [
+            "1.25,04",
+            "1.19,28"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "3.26,93",
+          "Dato": "06.12.2026",
+          "Sted": "Finnsnes",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "294",
+          "RA": "2042",
+          "pid": "4295519",
+          "splits": [
+            "1.36,65",
+            "1.50,28"
+          ]
         }
       ]
     }
