@@ -4,7 +4,7 @@
   "club": "Sandane TIL",
   "birthYear": 2013,
   "gender": "female",
-  "timestamp": "2026-12-07T08:44:00.037Z",
+  "timestamp": "2026-12-07T13:48:07.653Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -18,6 +18,17 @@
           "RK": "288",
           "RA": "1865",
           "pid": "4287017"
+        },
+        {
+          "Tid": "56,68",
+          "Dato": "14.03.2026",
+          "Sted": "Nordfjordeid",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4286911",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -33,6 +44,64 @@
           "RK": "240",
           "RA": "1414",
           "pid": "4286990"
+        },
+        {
+          "Tid": "1.00,03",
+          "Dato": "14.03.2026",
+          "Sted": "Nordfjordeid",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4286909"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Rygg",
+      "races": [
+        {
+          "Tid": "56,84",
+          "Dato": "06.06.2026",
+          "Sted": "Førde",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "225",
+          "RA": "1473",
+          "pid": "4286912"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "1.36,02",
+          "Dato": "06.06.2026",
+          "Sted": "Førde",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "268",
+          "RA": "1602",
+          "pid": "4286913",
+          "splits": [
+            "",
+            ""
+          ]
+        },
+        {
+          "Tid": "1.49,26",
+          "Dato": "14.03.2026",
+          "Sted": "Nordfjordeid",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4286910",
+          "splits": [
+            "56,68",
+            "52,58"
+          ]
         }
       ]
     }

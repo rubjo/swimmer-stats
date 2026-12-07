@@ -4,7 +4,7 @@
   "club": "Bergens SC",
   "birthYear": 2015,
   "gender": "female",
-  "timestamp": "2026-12-06T22:13:58.150Z",
+  "timestamp": "2026-12-07T14:50:39.531Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -51,6 +51,17 @@
           "RA": "",
           "pid": "4249757",
           "partOf": "400m Fri"
+        },
+        {
+          "Tid": "42,51",
+          "Dato": "05.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4296897",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -73,8 +84,8 @@
           "Sted": "Slåtthaug",
           "Basseng": "25m",
           "D": "",
-          "RK": "66",
-          "RA": "1009",
+          "RK": "67",
+          "RA": "1010",
           "pid": "4263316"
         }
       ]
@@ -116,14 +127,28 @@
           "Sted": "Stemmemyren",
           "Basseng": "25m",
           "D": "D",
-          "RK": "158",
-          "RA": "1669",
+          "RK": "",
+          "RA": "",
           "pid": "4249758",
           "splits": [
             "45,58",
             "53,66"
           ],
           "partOf": "400m Fri"
+        },
+        {
+          "Tid": "1.28,49",
+          "Dato": "05.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "87",
+          "RA": "1367",
+          "pid": "4296896",
+          "splits": [
+            "42,51",
+            "45,98"
+          ]
         }
       ]
     },
@@ -136,8 +161,8 @@
           "Sted": "Stemmemyren",
           "Basseng": "25m",
           "D": "",
-          "RK": "125",
-          "RA": "1454",
+          "RK": "",
+          "RA": "",
           "pid": "4248247"
         },
         {
@@ -149,6 +174,17 @@
           "RK": "",
           "RA": "",
           "pid": "4263154"
+        },
+        {
+          "Tid": "51,03",
+          "Dato": "06.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "123",
+          "RA": "1453",
+          "pid": "4297642",
+          "partOf": "200m Individuell medley"
         }
       ]
     },
@@ -248,9 +284,111 @@
           "Sted": "Slåtthaug",
           "Basseng": "25m",
           "D": "",
-          "RK": "208",
-          "RA": "1726",
+          "RK": "",
+          "RA": "",
           "pid": "4263479"
+        },
+        {
+          "Tid": "56,09",
+          "Dato": "06.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "192",
+          "RA": "1669",
+          "pid": "4296450"
+        },
+        {
+          "Tid": "57,50",
+          "Dato": "05.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4297378",
+          "partOf": "200m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Rygg",
+      "races": [
+        {
+          "Tid": "1.44,14",
+          "Dato": "05.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "92",
+          "RA": "873",
+          "pid": "4296582",
+          "splits": [
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "2.06,79",
+          "Dato": "05.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "188",
+          "RA": "1510",
+          "pid": "4297379",
+          "splits": [
+            "57,50",
+            "1.09,29"
+          ],
+          "partOf": "200m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "200m Individuell medley",
+      "races": [
+        {
+          "Tid": "3.47,75",
+          "Dato": "06.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "102",
+          "RA": "1095",
+          "pid": "4297641",
+          "splits": [
+            "51,03",
+            "57,53",
+            "1.10,78",
+            "48,41"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "200m Bryst",
+      "races": [
+        {
+          "Tid": "4.19,56",
+          "Dato": "05.12.2026",
+          "Sted": "Slåtthaug",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "140",
+          "RA": "1188",
+          "pid": "4297377",
+          "splits": [
+            "57,50",
+            "1.09,29",
+            "1.07,76",
+            "1.05,01"
+          ]
         }
       ]
     }
