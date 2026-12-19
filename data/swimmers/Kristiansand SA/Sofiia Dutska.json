@@ -4,7 +4,7 @@
   "club": "Kristiansand SA",
   "birthYear": 2008,
   "gender": "female",
-  "timestamp": "2026-12-14T18:56:59.223Z",
+  "timestamp": "2026-12-19T04:54:05.802Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -636,8 +636,8 @@
           "Sted": "Grimstad",
           "Basseng": "25m",
           "D": "",
-          "RK": "",
-          "RA": "",
+          "RK": "23",
+          "RA": "247",
           "pid": "4242395"
         },
         {
@@ -1181,6 +1181,46 @@
           "RK": "20",
           "RA": "129",
           "pid": "4242447"
+        },
+        {
+          "Tid": "37,48",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "",
+          "pid": "4301499"
+        },
+        {
+          "Tid": "39,06",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4301610",
+          "partOf": "100m Bryst"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Bryst",
+      "races": [
+        {
+          "Tid": "1.24,92",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "24",
+          "RA": "215",
+          "pid": "4301609",
+          "splits": [
+            "39,06",
+            "45,86"
+          ]
         }
       ]
     }

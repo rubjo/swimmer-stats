@@ -4,7 +4,7 @@
   "club": "Kristiansand SA",
   "birthYear": 2012,
   "gender": "female",
-  "timestamp": "2026-12-14T19:55:00.582Z",
+  "timestamp": "2026-12-19T06:22:41.411Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -203,6 +203,17 @@
           "RK": "",
           "RA": "",
           "pid": "4283425"
+        },
+        {
+          "Tid": "40,01",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "256",
+          "RA": "1671",
+          "pid": "4301656",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -676,10 +687,21 @@
           "Sted": "Flekkefjord",
           "Basseng": "25m",
           "D": "D",
-          "RK": "270",
-          "RA": "1761",
+          "RK": "",
+          "RA": "",
           "pid": "4283753",
           "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "53,57",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "252",
+          "RA": "1523",
+          "pid": "4301606",
+          "partOf": "100m Bryst"
         }
       ]
     },
@@ -922,6 +944,20 @@
             "55,17"
           ],
           "partOf": "400m Fri"
+        },
+        {
+          "Tid": "1.25,71",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "222",
+          "RA": "1260",
+          "pid": "4301655",
+          "splits": [
+            "40,01",
+            "45,70"
+          ]
         }
       ]
     },
@@ -1364,14 +1400,28 @@
           "Sted": "Flekkefjord",
           "Basseng": "25m",
           "D": "D",
-          "RK": "238",
-          "RA": "1443",
+          "RK": "",
+          "RA": "",
           "pid": "4283754",
           "splits": [
             "58,07",
             "1.04,35"
           ],
           "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "1.53,46",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "218",
+          "RA": "1240",
+          "pid": "4301605",
+          "splits": [
+            "53,57",
+            "59,89"
+          ]
         }
       ]
     },

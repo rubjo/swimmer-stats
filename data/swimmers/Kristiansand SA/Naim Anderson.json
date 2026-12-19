@@ -4,7 +4,7 @@
   "club": "Kristiansand SA",
   "birthYear": 2012,
   "gender": "male",
-  "timestamp": "2026-12-14T07:42:32.444Z",
+  "timestamp": "2026-12-19T04:45:49.916Z",
   "disciplines": [
     {
       "distanse": "50m Fri",
@@ -175,8 +175,8 @@
           "Sted": "Grimstad",
           "Basseng": "25m",
           "D": "D",
-          "RK": "243",
-          "RA": "1688",
+          "RK": "",
+          "RA": "",
           "pid": "4243038",
           "partOf": "200m Fri"
         },
@@ -207,6 +207,16 @@
           "splits": [
             ""
           ]
+        },
+        {
+          "Tid": "36,17",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "216",
+          "RA": "1460",
+          "pid": "4301505"
         }
       ]
     },
@@ -339,7 +349,7 @@
           "Basseng": "25m",
           "D": "D",
           "RK": "228",
-          "RA": "1519",
+          "RA": "1522",
           "pid": "4243039",
           "splits": [
             "39,55",
@@ -417,6 +427,25 @@
             "51,19",
             "54,02",
             "48,57"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Individuell medley",
+      "races": [
+        {
+          "Tid": "1.41,77",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "175",
+          "RA": "1000",
+          "pid": "4301661",
+          "splits": [
+            "46,89",
+            "54,88"
           ]
         }
       ]

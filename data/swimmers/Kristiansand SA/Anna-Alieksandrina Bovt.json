@@ -4,7 +4,7 @@
   "club": "Kristiansand SA",
   "birthYear": 2013,
   "gender": "female",
-  "timestamp": "2026-12-14T07:45:38.893Z",
+  "timestamp": "2026-12-19T04:59:10.143Z",
   "disciplines": [
     {
       "distanse": "50m Bryst",
@@ -45,10 +45,21 @@
           "Sted": "Flekkefjord",
           "Basseng": "25m",
           "D": "D",
-          "RK": "269",
-          "RA": "1596",
+          "RK": "270",
+          "RA": "1598",
           "pid": "4283768",
           "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "55,11",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4301612",
+          "partOf": "100m Bryst"
         }
       ]
     },
@@ -61,8 +72,8 @@
           "Sted": "Grimstad",
           "Basseng": "25m",
           "D": "D",
-          "RK": "282",
-          "RA": "1822",
+          "RK": "",
+          "RA": "",
           "pid": "4243136",
           "partOf": "200m Fri"
         },
@@ -76,6 +87,17 @@
           "RA": "",
           "pid": "4243356",
           "partOf": "400m Fri"
+        },
+        {
+          "Tid": "40,29",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "264",
+          "RA": "1699",
+          "pid": "4301660",
+          "partOf": "100m Fri"
         }
       ]
     },
@@ -88,8 +110,8 @@
           "Sted": "Grimstad",
           "Basseng": "25m",
           "D": "D",
-          "RK": "253",
-          "RA": "1530",
+          "RK": "",
+          "RA": "",
           "pid": "4243137",
           "splits": [
             "42,01",
@@ -111,6 +133,20 @@
             "51,57"
           ],
           "partOf": "400m Fri"
+        },
+        {
+          "Tid": "1.25,61",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "204",
+          "RA": "1255",
+          "pid": "4301659",
+          "splits": [
+            "40,29",
+            "45,32"
+          ]
         }
       ]
     },
@@ -123,8 +159,8 @@
           "Sted": "Grimstad",
           "Basseng": "25m",
           "D": "",
-          "RK": "192",
-          "RA": "1126",
+          "RK": "193",
+          "RA": "1128",
           "pid": "4242871",
           "splits": [
             "47,55",
@@ -209,6 +245,17 @@
           "RA": "1245",
           "pid": "4283848",
           "partOf": "200m Individuell medley"
+        },
+        {
+          "Tid": "49,08",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4301564",
+          "partOf": "100m Butterfly"
         }
       ]
     },
@@ -221,14 +268,28 @@
           "Sted": "Flekkefjord",
           "Basseng": "25m",
           "D": "D",
-          "RK": "245",
-          "RA": "1360",
+          "RK": "",
+          "RA": "",
           "pid": "4283769",
           "splits": [
             "54,84",
             "1.03,22"
           ],
           "partOf": "200m Bryst"
+        },
+        {
+          "Tid": "1.56,68",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "243",
+          "RA": "1328",
+          "pid": "4301611",
+          "splits": [
+            "55,11",
+            "1.01,57"
+          ]
         }
       ]
     },
@@ -291,6 +352,25 @@
             "1.03,22",
             "1.04,12",
             "1.07,35"
+          ]
+        }
+      ]
+    },
+    {
+      "distanse": "100m Butterfly",
+      "races": [
+        {
+          "Tid": "1.50,44",
+          "Dato": "12.12.2026",
+          "Sted": "Lillesand",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "176",
+          "RA": "983",
+          "pid": "4301563",
+          "splits": [
+            "49,08",
+            "1.01,36"
           ]
         }
       ]
