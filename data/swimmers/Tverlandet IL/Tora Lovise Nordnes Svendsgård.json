@@ -1,0 +1,70 @@
+{
+  "swimmerId": "52552",
+  "name": "Tora Lovise Nordnes Svendsgård",
+  "club": "Tverlandet IL",
+  "birthYear": 2016,
+  "gender": "female",
+  "timestamp": "2026-12-31T23:20:14.017Z",
+  "disciplines": [
+    {
+      "distanse": "50m Rygg",
+      "races": [
+        {
+          "Tid": "51,29",
+          "Dato": "15.11.2026",
+          "Sted": "Tverlandet",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "1322",
+          "pid": "4273863"
+        },
+        {
+          "Tid": "58,81",
+          "Dato": "11.10.2026",
+          "Sted": "Bodø",
+          "Basseng": "25m",
+          "D": "F",
+          "RK": "",
+          "RA": "",
+          "pid": "4239841"
+        }
+      ]
+    },
+    {
+      "distanse": "50m Fri",
+      "races": [
+        {
+          "Tid": "51,66",
+          "Dato": "10.10.2026",
+          "Sted": "Bodø",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4239125",
+          "partOf": "100m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "1.59,31",
+          "Dato": "10.10.2026",
+          "Sted": "Bodø",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "1944",
+          "pid": "4239124",
+          "splits": [
+            "51,66",
+            "1.07,65"
+          ]
+        }
+      ]
+    }
+  ]
+}
