@@ -1,0 +1,55 @@
+{
+  "swimmerId": "56349",
+  "name": "Frida Engen Løvbugten",
+  "club": "Ringerike SK",
+  "birthYear": 2016,
+  "gender": "female",
+  "timestamp": "2027-01-01T06:02:06.665Z",
+  "disciplines": [
+    {
+      "distanse": "50m Fri",
+      "races": [
+        {
+          "Tid": "47,52",
+          "Dato": "10.10.2026",
+          "Sted": "Kongsberg",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "2125",
+          "pid": "4237733"
+        },
+        {
+          "Tid": "50,50",
+          "Dato": "10.10.2026",
+          "Sted": "Kongsberg",
+          "Basseng": "25m",
+          "D": "D",
+          "RK": "",
+          "RA": "",
+          "pid": "4238077",
+          "partOf": "100m Fri"
+        }
+      ]
+    },
+    {
+      "distanse": "100m Fri",
+      "races": [
+        {
+          "Tid": "1.51,36",
+          "Dato": "10.10.2026",
+          "Sted": "Kongsberg",
+          "Basseng": "25m",
+          "D": "",
+          "RK": "",
+          "RA": "1878",
+          "pid": "4238076",
+          "splits": [
+            "50,50",
+            "1.00,86"
+          ]
+        }
+      ]
+    }
+  ]
+}
